@@ -25,6 +25,10 @@
 }
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
     @apply bg-steam-deepest text-steam-text-primary font-sans antialiased;
   }

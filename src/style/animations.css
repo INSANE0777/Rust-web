@@ -1,3 +1,5 @@
+/* === Utility animations (non-scroll) === */
+
 @keyframes badgePulse {
   0%, 100% { transform: scale(1); }
   50%      { transform: scale(1.05); }
@@ -47,3 +49,90 @@
 
 .scrollbar-hide::-webkit-scrollbar { display: none; }
 .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* === Scroll-triggered animations via IntersectionObserver === */
+
+/* Base state: hidden */
+[data-animate] {
+  opacity: 0;
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+/* Visible state: animate in */
+[data-animate].visible {
+  opacity: 1;
+}
+
+/* fade-up */
+[data-animate="fade-up"] {
+  transform: translateY(30px);
+}
+[data-animate="fade-up"].visible {
+  transform: translateY(0);
+}
+
+/* slide-left */
+[data-animate="slide-left"] {
+  transform: translateX(-40px);
+}
+[data-animate="slide-left"].visible {
+  transform: translateX(0);
+}
+
+/* slide-right */
+[data-animate="slide-right"] {
+  transform: translateX(40px);
+}
+[data-animate="slide-right"].visible {
+  transform: translateX(0);
+}
+
+/* scale-in */
+[data-animate="scale-in"] {
+  transform: scale(0.95);
+}
+[data-animate="scale-in"].visible {
+  transform: scale(1);
+}
+
+/* stagger-children: children animate one by one */
+[data-animate="stagger-children"] > * {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+[data-animate="stagger-children"].visible > *:nth-child(1) { transition-delay: 0.0s; opacity: 1; transform: translateY(0); }
+[data-animate="stagger-children"].visible > *:nth-child(2) { transition-delay: 0.08s; opacity: 1; transform: translateY(0); }
+[data-animate="stagger-children"].visible > *:nth-child(3) { transition-delay: 0.16s; opacity: 1; transform: translateY(0); }
+[data-animate="stagger-children"].visible > *:nth-child(4) { transition-delay: 0.24s; opacity: 1; transform: translateY(0); }
+[data-animate="stagger-children"].visible > *:nth-child(5) { transition-delay: 0.32s; opacity: 1; transform: translateY(0); }
+[data-animate="stagger-children"].visible > *:nth-child(6) { transition-delay: 0.40s; opacity: 1; transform: translateY(0); }
+[data-animate="stagger-children"].visible > *:nth-child(7) { transition-delay: 0.48s; opacity: 1; transform: translateY(0); }
+[data-animate="stagger-children"].visible > *:nth-child(8) { transition-delay: 0.56s; opacity: 1; transform: translateY(0); }
+[data-animate="stagger-children"].visible > *:nth-child(9) { transition-delay: 0.64s; opacity: 1; transform: translateY(0); }
+[data-animate="stagger-children"].visible > *:nth-child(10) { transition-delay: 0.72s; opacity: 1; transform: translateY(0); }
+
+/* text-reveal: characters animate in */
+[data-animate="text-reveal"] > span {
+  opacity: 0;
+  transform: translateY(10px);
+  display: inline-block;
+  transition: opacity 0.3s ease-out, transform 0.3s ease-out;
+}
+[data-animate="text-reveal"].visible > span {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* parallax */
+[data-animate="parallax"] {
+  opacity: 1;
+  transform: none;
+  will-change: transform;
+}
+
+/* counter (just fade in, actual counting done differently) */
+[data-animate="counter"] {
+  opacity: 1;
+  transform: none;
+}

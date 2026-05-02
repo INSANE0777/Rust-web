@@ -21,8 +21,8 @@ serde = { version = "1", features = ["derive"] }
 web-sys = { version = "0.3", features = [
     "Window", "Document", "Element", "HtmlElement",
     "IntersectionObserver", "IntersectionObserverEntry",
-    "IntersectionObserverInit", "ScrollBehavior",
-    "ScrollToOptions", "MediaQueryList",
+    "IntersectionObserverInit", "NodeList",
+    "ScrollBehavior", "ScrollToOptions", "MediaQueryList",
 ], optional = true }
 
 [features]
@@ -45,3 +45,5 @@ tailwind-config-file = "tailwind.config.js"
 browserquery = "defaults"
 reload-port = 3001
 site-addr = "127.0.0.1:3000"
+bin-features = ["ssr"]
+lib-features = ["hydrate"]
