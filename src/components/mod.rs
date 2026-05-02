@@ -1,2 +1,16 @@
 pub mod navbar;
 pub mod footer;
+pub mod review_score;
+pub mod price_display;
+pub mod platform_icons;
+pub mod section_header;
+pub mod horizontal_scroller;
+pub mod system_requirements;
+pub mod loading_skeleton;
+pub mod game_card;
+pub mod hero_carousel;
+pub mod search_overlay;
+pub mod media_carousel;
+pub mod cart_drawer;
+pub mod wishlist_button;
+pub mod filter_sidebar;
