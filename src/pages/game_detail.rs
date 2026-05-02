@@ -1,6 +1,7 @@
 use leptos::prelude::*;
 use leptos_router::components::A;
 
+use crate::components::icons::*;
 use crate::components::horizontal_scroller::HorizontalScroller;
 use crate::components::media_carousel::MediaCarousel;
 use crate::components::platform_icons::PlatformIcons;
@@ -54,7 +55,7 @@ pub fn GameDetailPage(slug: String) -> impl IntoView {
                                             </h1>
                                             <div class="flex items-center gap-2 mb-3 text-sm text-steam-text-secondary">
                                                 <span>{game.developer.clone()}</span>
-                                                <span>"\u{2022}"</span>
+                                                <span><IconBullet class="w-2 h-2 inline".to_string() /></span>
                                                 <span>{game.publisher.clone()}</span>
                                             </div>
                                             <div class="flex flex-wrap gap-2 mb-3">

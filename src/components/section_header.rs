@@ -1,4 +1,5 @@
 use leptos::prelude::*;
+use crate::components::icons::*;
 
 #[component]
 pub fn SectionHeader(title: &'static str, href: Option<&'static str>) -> impl IntoView {
@@ -8,7 +9,7 @@ pub fn SectionHeader(title: &'static str, href: Option<&'static str>) -> impl In
             {href.map(|h| {
                 view! {
                     <a href=h class="text-steam-accent text-sm hover:text-steam-neon transition-colors">
-                        "See more \u{2192}"
+                        "See more " <IconArrowRight class="w-4 h-4".to_string() />
                     </a>
                 }
             })}

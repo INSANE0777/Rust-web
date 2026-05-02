@@ -1,4 +1,5 @@
 use leptos::prelude::*;
+use crate::components::icons::*;
 
 #[component]
 pub fn NavBar(
@@ -21,16 +22,16 @@ pub fn NavBar(
                         class="px-3 py-1 text-steam-text-secondary hover:text-white text-sm rounded hover:bg-steam-elevated transition-colors"
                         on:click=move |_| set_search_open.set(true)
                     >
-                        "🔍 Search"
+                        <IconSearch class="w-4 h-4".to_string() /> " Search"
                     </button>
                     <a href="/wishlist" class="px-3 py-1 text-steam-text-secondary hover:text-white text-sm rounded hover:bg-steam-elevated transition-colors">
-                        "♡ Wishlist"
+                        <IconHeartEmpty class="w-4 h-4".to_string() /> " Wishlist"
                     </a>
                     <button
                         class="px-3 py-1 text-steam-text-secondary hover:text-white text-sm rounded hover:bg-steam-elevated transition-colors"
                         on:click=move |_| set_cart_open.set(true)
                     >
-                        "🛒 Cart"
+                        <IconCart class="w-4 h-4".to_string() /> " Cart"
                     </button>
                 </div>
             </div>

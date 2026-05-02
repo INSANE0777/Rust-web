@@ -1,6 +1,7 @@
 use leptos::prelude::*;
 use leptos_router::components::A;
 
+use crate::components::icons::*;
 use crate::data::model::GameSummary;
 
 #[component]
@@ -41,7 +42,7 @@ pub fn SearchOverlay(
             // Search panel
             <div class="relative max-w-3xl mx-auto mt-20 glass rounded-xl overflow-hidden">
                 <div class="flex items-center gap-3 px-6 py-4 border-b border-white/10">
-                    <span class="text-steam-text-secondary">"🔍"</span>
+                    <span class="text-steam-text-secondary"><IconSearch class="w-5 h-5 text-steam-text-secondary".to_string() /></span>
                     <input
                         type="text"
                         class="flex-1 bg-transparent text-white text-lg outline-none placeholder-steam-text-muted"
@@ -53,7 +54,7 @@ pub fn SearchOverlay(
                         class="text-steam-text-secondary hover:text-white"
                         on:click=move |_| set_is_open.set(false)
                     >
-                        "✕"
+                        <IconClose class="w-4 h-4".to_string() />
                     </button>
                 </div>
                 <div class="max-h-96 overflow-y-auto p-4">

@@ -1,4 +1,5 @@
 use leptos::prelude::*;
+use crate::components::icons::*;
 use crate::data::model::Platform;
 
 #[derive(Clone, Debug)]
@@ -105,11 +106,12 @@ pub fn FilterSidebar(filters: ReadSignal<FilterState>, set_filters: WriteSignal<
             <div>
                 <h3 class="text-white font-bold text-sm mb-3">"Platform"</h3>
                 <div class="space-y-2">
-                    {[(Platform::Windows, "🪟 Windows"), (Platform::Mac, "🍎 macOS"), (Platform::Linux, "🐧 Linux")]
+                    {[Platform::Windows, Platform::Mac, Platform::Linux]
                         .into_iter()
-                        .map(|(platform, label)| {
+                        .map(|platform| {
                             let platform_clone = platform.clone();
                             let platform_clone2 = platform.clone();
+                            let platform_clone3 = platform.clone();
                             let is_checked = move || filters.get().platforms.contains(&platform_clone);
                             view! {
                                 <label class="flex items-center gap-2 cursor-pointer">
@@ -128,7 +130,13 @@ pub fn FilterSidebar(filters: ReadSignal<FilterState>, set_filters: WriteSignal<
                                             });
                                         }
                                     />
-                                    <span class="text-steam-text-secondary text-sm">{label}</span>
+                                    <span class="text-steam-text-secondary text-sm">
+                                        {match platform_clone3 {
+                                            Platform::Windows => view! { <><IconWindows class="w-4 h-4 inline".to_string() /> " Windows"</> }.into_any(),
+                                            Platform::Mac => view! { <><IconApple class="w-4 h-4 inline".to_string() /> " macOS"</> }.into_any(),
+                                            Platform::Linux => view! { <><IconLinux class="w-4 h-4 inline".to_string() /> " Linux"</> }.into_any(),
+                                        }}
+                                    </span>
                                 </label>
                             }
                         }).collect_view()

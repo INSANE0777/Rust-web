@@ -1,6 +1,7 @@
 use leptos::prelude::*;
 use leptos_router::components::A;
 
+use crate::components::icons::*;
 use crate::components::price_display::PriceDisplay;
 use crate::data::model::Game;
 
@@ -9,13 +10,16 @@ pub fn HeroCarousel(games: Vec<Game>) -> impl IntoView {
     let (current, set_current) = signal(0usize);
     let len = games.len();
 
-    // Auto-rotate every 6 seconds
-    let _ = set_interval(
-        move || {
-            set_current.update(|c| *c = (*c + 1) % len);
-        },
-        std::time::Duration::from_secs(6),
-    );
+    // Auto-rotate every 6 seconds (browser only — set_interval panics on server)
+    #[cfg(feature = "hydrate")]
+    {
+        let _ = set_interval(
+            move || {
+                set_current.update(|c| *c = (*c + 1) % len);
+            },
+            std::time::Duration::from_secs(6),
+        );
+    }
 
     let go_to = move |idx: usize| {
         set_current.set(idx);
@@ -83,13 +87,13 @@ pub fn HeroCarousel(games: Vec<Game>) -> impl IntoView {
                 class="absolute left-4 top-1/2 -translate-y-1/2 z-20 bg-black/40 hover:bg-black/60 text-white p-3 rounded-full transition-colors"
                 on:click=go_prev
             >
-                "←"
+                <IconArrowLeft class="w-6 h-6 text-white".to_string() />
             </button>
             <button
                 class="absolute right-4 top-1/2 -translate-y-1/2 z-20 bg-black/40 hover:bg-black/60 text-white p-3 rounded-full transition-colors"
                 on:click=go_next
             >
-                "→"
+                <IconArrowRight class="w-6 h-6 text-white".to_string() />
             </button>
 
             // Dot indicators

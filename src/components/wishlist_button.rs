@@ -1,4 +1,5 @@
 use leptos::prelude::*;
+use crate::components::icons::*;
 
 #[component]
 pub fn WishlistButton(game_id: u32, initial_state: bool) -> impl IntoView {
@@ -22,7 +23,11 @@ pub fn WishlistButton(game_id: u32, initial_state: bool) -> impl IntoView {
                 set_is_wishlisted.update(|v| *v = !*v);
             }
         >
-            {move || if is_wishlisted.get() { "\u{2665} In Wishlist" } else { "\u{2661} Add to Wishlist" }}
+            {move || if is_wishlisted.get() {
+                view! { <><IconHeartFilled class="w-4 h-4".to_string() /> " In Wishlist"</> }.into_any()
+            } else {
+                view! { <><IconHeartEmpty class="w-4 h-4".to_string() /> " Add to Wishlist"</> }.into_any()
+            }}
         </button>
     }
 }

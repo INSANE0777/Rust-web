@@ -1,5 +1,6 @@
 use leptos::prelude::*;
 use leptos_router::components::A;
+use crate::components::icons::*;
 use crate::components::price_display::PriceDisplay;
 use crate::data::games;
 use crate::server::functions::{get_cart, remove_from_cart};
@@ -44,7 +45,7 @@ pub fn CartDrawer(is_open: ReadSignal<bool>, set_is_open: WriteSignal<bool>) -> 
                     class="text-steam-text-secondary hover:text-white text-2xl leading-none"
                     on:click=move |_| set_is_open.set(false)
                 >
-                    "\u{2715}"
+                    <IconClose class="w-4 h-4".to_string() />
                 </button>
             </div>
 
@@ -108,7 +109,7 @@ pub fn CartDrawer(is_open: ReadSignal<bool>, set_is_open: WriteSignal<bool>) -> 
                                         title=move || format!("Remove {}", remove_title)
                                         on:click=move |_| { remove_action.dispatch(game_id); }
                                     >
-                                        "\u{2715}"
+                                        <IconClose class="w-3 h-3".to_string() />
                                     </button>
                                 </div>
                             }
