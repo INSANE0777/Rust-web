@@ -61,7 +61,7 @@ impl ReviewLabel {
     }
 }
 
-#[derive(Debug, Clone, Serialize, Deserialize)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct ReviewScore {
     pub positive_percent: u8,
     pub total_reviews: u32,
@@ -69,7 +69,7 @@ pub struct ReviewScore {
     pub recent_label: ReviewLabel,
 }
 
-#[derive(Debug, Clone, Serialize, Deserialize)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct Requirements {
     pub os: String,
     pub processor: String,
@@ -78,13 +78,13 @@ pub struct Requirements {
     pub storage: String,
 }
 
-#[derive(Debug, Clone, Serialize, Deserialize)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct SystemRequirements {
     pub minimum: Requirements,
     pub recommended: Requirements,
 }
 
-#[derive(Debug, Clone, Serialize, Deserialize)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct Dlc {
     pub id: u32,
     pub title: String,
@@ -93,7 +93,7 @@ pub struct Dlc {
     pub discount_percent: Option<u8>,
 }
 
-#[derive(Debug, Clone, Serialize, Deserialize)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct Game {
     pub id: u32,
     pub title: String,

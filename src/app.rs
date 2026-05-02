@@ -5,6 +5,7 @@ use crate::components::navbar::NavBar;
 use crate::components::footer::Footer;
 use crate::pages::home::HomePage;
 use crate::pages::game_detail::GameDetailPage;
+use crate::pages::search::SearchPage;
 
 #[component]
 pub fn App() -> impl IntoView {
@@ -20,6 +21,7 @@ pub fn App() -> impl IntoView {
                     let slug = params.get().get("slug").unwrap_or_default();
                     view! { <GameDetailPage slug /> }
                 } />
+                <Route path=path!("/search") view=SearchPage />
             </Routes>
         </Router>
         <Footer />
