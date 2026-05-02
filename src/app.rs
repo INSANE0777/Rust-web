@@ -3,13 +3,16 @@ use leptos_meta::*;
 use leptos_router::{components::*, hooks::use_params_map, path};
 use crate::components::navbar::NavBar;
 use crate::components::footer::Footer;
+use crate::components::cart_drawer::CartDrawer;
 use crate::pages::home::HomePage;
 use crate::pages::game_detail::GameDetailPage;
 use crate::pages::search::SearchPage;
+use crate::pages::wishlist::WishlistPage;
 
 #[component]
 pub fn App() -> impl IntoView {
     provide_meta_context();
+    let (cart_open, set_cart_open) = signal(false);
 
     view! {
         <NavBar />
@@ -22,8 +25,10 @@ pub fn App() -> impl IntoView {
                     view! { <GameDetailPage slug /> }
                 } />
                 <Route path=path!("/search") view=SearchPage />
+                <Route path=path!("/wishlist") view=WishlistPage />
             </Routes>
         </Router>
+        <CartDrawer is_open=cart_open set_is_open=set_cart_open />
         <Footer />
     }
 }
