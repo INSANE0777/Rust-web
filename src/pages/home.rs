@@ -17,64 +17,56 @@ pub fn HomePage() -> impl IntoView {
     let free: Vec<_> = all.iter().filter(|g| g.is_free).take(10).cloned().collect();
     let categories = all_categories();
 
-    let reveal_class = "animate-fade-slide-up";
-
     view! {
         <div class="min-h-screen bg-steam-deepest">
             // Hero Carousel
-            <HeroCarousel games=featured />
+            <div data-animate="scale-in">
+                <HeroCarousel games=featured />
+            </div>
 
             // Special Offers
-            <section class={format!("py-8 {}", reveal_class)}>
+            <section class="py-8" data-animate="fade-up">
                 <SectionHeader title="Special Offers" href=Some("/category/specials") />
-                <HorizontalScroller>
-                    {specials.into_iter().enumerate().map(|(i, game)| {
+                <HorizontalScroller animate="stagger-children".to_string()>
+                    {specials.into_iter().map(|game| {
                         view! {
-                            <div class={format!("animate-fade-slide-up stagger-{}", (i % 8) + 1)}>
-                                <GameCardMedium game=GameSummary::from(game) />
-                            </div>
+                            <GameCardMedium game=GameSummary::from(game) />
                         }
                     }).collect_view()}
                 </HorizontalScroller>
             </section>
 
             // Top Sellers
-            <section class={format!("py-8 {}", reveal_class)}>
+            <section class="py-8" data-animate="fade-up">
                 <SectionHeader title="Top Sellers" href=Some("/category/top-sellers") />
-                <HorizontalScroller>
-                    {top_sellers.into_iter().enumerate().map(|(i, game)| {
+                <HorizontalScroller animate="stagger-children".to_string()>
+                    {top_sellers.into_iter().map(|game| {
                         view! {
-                            <div class={format!("animate-fade-slide-up stagger-{}", (i % 8) + 1)}>
-                                <GameCardMedium game=GameSummary::from(game) />
-                            </div>
+                            <GameCardMedium game=GameSummary::from(game) />
                         }
                     }).collect_view()}
                 </HorizontalScroller>
             </section>
 
             // Popular Upcoming
-            <section class={format!("py-8 {}", reveal_class)}>
+            <section class="py-8" data-animate="fade-up">
                 <SectionHeader title="Popular Upcoming" href=Some("/category/upcoming") />
-                <HorizontalScroller>
-                    {upcoming.into_iter().enumerate().map(|(i, game)| {
+                <HorizontalScroller animate="stagger-children".to_string()>
+                    {upcoming.into_iter().map(|game| {
                         view! {
-                            <div class={format!("animate-fade-slide-up stagger-{}", (i % 8) + 1)}>
-                                <GameCardMedium game=GameSummary::from(game) />
-                            </div>
+                            <GameCardMedium game=GameSummary::from(game) />
                         }
                     }).collect_view()}
                 </HorizontalScroller>
             </section>
 
             // Trending Free
-            <section class={format!("py-8 {}", reveal_class)}>
+            <section class="py-8" data-animate="fade-up">
                 <SectionHeader title="Trending Free" href=Some("/category/free-to-play") />
-                <HorizontalScroller>
-                    {free.into_iter().enumerate().map(|(i, game)| {
+                <HorizontalScroller animate="stagger-children".to_string()>
+                    {free.into_iter().map(|game| {
                         view! {
-                            <div class={format!("animate-fade-slide-up stagger-{}", (i % 8) + 1)}>
-                                <GameCardMedium game=GameSummary::from(game) />
-                            </div>
+                            <GameCardMedium game=GameSummary::from(game) />
                         }
                     }).collect_view()}
                 </HorizontalScroller>

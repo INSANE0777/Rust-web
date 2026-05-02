@@ -49,6 +49,14 @@ pub fn shell(options: LeptosOptions) -> impl IntoView {
             <head>
                 <meta charset="utf-8"/>
                 <meta name="viewport" content="width=device-width, initial-scale=1"/>
+                // GSAP + ScrollTrigger
+                <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+                <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+                // Lenis smooth scroll
+                <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+                <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.css"/>
+                // Animation initialization
+                <script src="/js/animations.js" defer></script>
                 <AutoReload options=options.clone() />
                 <HydrationScripts options />
                 <link rel="stylesheet" href="/pkg/steam-store.css"/>

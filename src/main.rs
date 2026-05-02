@@ -11,7 +11,7 @@ async fn main() {
     use tower_http::compression::CompressionLayer;
     use tower_http::services::ServeDir;
 
-    let conf = get_configuration(None).unwrap();
+    let conf = get_configuration(Some("Cargo.toml")).unwrap();
     let leptos_options = conf.leptos_options;
     let routes = generate_route_list(|| view! { <App /> });
 
@@ -34,6 +34,7 @@ async fn main() {
         .fallback(leptos_axum::file_and_error_handler::<AppState, _>(shell))
         .nest_service("/static", ServeDir::new("static"))
         .nest_service("/media", ServeDir::new("public/media"))
+        .nest_service("/js", ServeDir::new("public/js"))
         .layer(CompressionLayer::new())
         .with_state(state);
 

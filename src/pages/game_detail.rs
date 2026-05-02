@@ -42,12 +42,12 @@ pub fn GameDetailPage(slug: String) -> impl IntoView {
                                 // Two-column layout
                                 <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
                                     // Media carousel (2/3 width)
-                                    <div class="lg:col-span-2">
+                                    <div class="lg:col-span-2" data-animate="fade-up">
                                         <MediaCarousel screenshots=game.screenshots.clone() />
                                     </div>
 
                                     // Sidebar (1/3 width)
-                                    <div class="space-y-6">
+                                    <div class="space-y-6" data-animate="slide-right">
                                         // Game info
                                         <div>
                                             <h1 class="text-3xl font-bold text-white mb-2">
@@ -98,7 +98,7 @@ pub fn GameDetailPage(slug: String) -> impl IntoView {
                                 </div>
 
                                 // About section
-                                <section class="mt-12">
+                                <section class="mt-12" data-animate="fade-up">
                                     <h2 class="text-xl font-bold text-white mb-4">"About This Game"</h2>
                                     <div
                                         class="text-steam-text-secondary leading-relaxed"
@@ -139,7 +139,7 @@ pub fn GameDetailPage(slug: String) -> impl IntoView {
                                 }}
 
                                 // System Requirements
-                                <section class="mt-12">
+                                <section class="mt-12" data-animate="fade-up">
                                     <h2 class="text-xl font-bold text-white mb-4">"System Requirements"</h2>
                                     <div class="bg-steam-surface rounded-lg p-6">
                                         <SystemRequirementsDisplay reqs=game.system_requirements.clone() />
@@ -147,9 +147,9 @@ pub fn GameDetailPage(slug: String) -> impl IntoView {
                                 </section>
 
                                 // More Like This
-                                <section class="mt-12">
+                                <section class="mt-12" data-animate="fade-up">
                                     <SectionHeader title="More Like This" href=None />
-                                    <HorizontalScroller>
+                                    <HorizontalScroller animate="stagger-children".to_string()>
                                         {games::all_games()
                                             .into_iter()
                                             .filter(|g| g.id != game.id)

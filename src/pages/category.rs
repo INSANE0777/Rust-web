@@ -21,12 +21,10 @@ pub fn CategoryPage(slug: String) -> impl IntoView {
     view! {
         <div class="min-h-screen bg-steam-deepest max-w-7xl mx-auto px-8 py-8">
             <h1 class="text-3xl font-bold text-white mb-6">{title}</h1>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-                {filtered.into_iter().enumerate().map(|(i, game)| {
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4" data-animate="stagger-children">
+                {filtered.into_iter().map(|game| {
                     view! {
-                        <div class={format!("animate-fade-slide-up stagger-{}", (i % 8) + 1)}>
-                            <GameCardMedium game />
-                        </div>
+                        <GameCardMedium game />
                     }
                 }).collect_view()}
             </div>
