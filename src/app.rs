@@ -7,6 +7,7 @@ use crate::components::cart_drawer::CartDrawer;
 use crate::pages::home::HomePage;
 use crate::pages::game_detail::GameDetailPage;
 use crate::pages::search::SearchPage;
+use crate::pages::category::CategoryPage;
 use crate::pages::wishlist::WishlistPage;
 
 #[component]
@@ -25,6 +26,11 @@ pub fn App() -> impl IntoView {
                     view! { <GameDetailPage slug /> }
                 } />
                 <Route path=path!("/search") view=SearchPage />
+                <Route path=path!("/category/:slug") view=move || {
+                    let params = use_params_map();
+                    let slug = params.get().get("slug").unwrap_or_default();
+                    view! { <CategoryPage slug /> }
+                } />
                 <Route path=path!("/wishlist") view=WishlistPage />
             </Routes>
         </Router>
