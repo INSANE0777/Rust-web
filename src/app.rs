@@ -1,9 +1,10 @@
 use leptos::prelude::*;
 use leptos_meta::*;
-use leptos_router::{components::*, path};
+use leptos_router::{components::*, hooks::use_params_map, path};
 use crate::components::navbar::NavBar;
 use crate::components::footer::Footer;
 use crate::pages::home::HomePage;
+use crate::pages::game_detail::GameDetailPage;
 
 #[component]
 pub fn App() -> impl IntoView {
@@ -14,6 +15,11 @@ pub fn App() -> impl IntoView {
         <Router>
             <Routes fallback=|| "Page not found.">
                 <Route path=path!("/") view=HomePage />
+                <Route path=path!("/game/:slug") view=move || {
+                    let params = use_params_map();
+                    let slug = params.get().get("slug").unwrap_or_default();
+                    view! { <GameDetailPage slug /> }
+                } />
             </Routes>
         </Router>
         <Footer />
