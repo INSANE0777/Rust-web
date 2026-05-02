@@ -1,0 +1,67 @@
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes badgePulse {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.05); }
+}
+
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.animate-fade-slide-up {
+  animation: fadeSlideUp 0.5s ease-out both;
+}
+
+.animate-badge-pulse {
+  animation: badgePulse 2s ease-in-out infinite;
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, #1B2838 25%, #2A475E 50%, #1B2838 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+.stagger-1 { animation-delay: 0.0s; }
+.stagger-2 { animation-delay: 0.08s; }
+.stagger-3 { animation-delay: 0.16s; }
+.stagger-4 { animation-delay: 0.24s; }
+.stagger-5 { animation-delay: 0.32s; }
+.stagger-6 { animation-delay: 0.40s; }
+.stagger-7 { animation-delay: 0.48s; }
+.stagger-8 { animation-delay: 0.56s; }
+
+.game-card {
+  transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+              box-shadow 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.game-card:hover {
+  transform: scale(1.02) translateY(-4px);
+  box-shadow: 0 0 20px rgba(0, 240, 255, 0.12),
+              0 14px 40px rgba(0, 0, 0, 0.6);
+}
+
+.btn-primary {
+  transition: box-shadow 0.3s ease, background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 0 15px rgba(102, 192, 244, 0.4),
+              0 0 30px rgba(102, 192, 244, 0.2);
+}
+
+.hero-bg {
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(102, 192, 244, 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(184, 0, 255, 0.06) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 80%, rgba(0, 240, 255, 0.04) 0%, transparent 50%);
+}
+
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }

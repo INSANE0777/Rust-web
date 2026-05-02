@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./src/style/animations.css";
 
 @source "../src/**/*.rs";
 
