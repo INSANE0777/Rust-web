@@ -5,6 +5,7 @@ use crate::components::navbar::NavBar;
 use crate::components::footer::Footer;
 use crate::components::search_overlay::SearchOverlay;
 use crate::components::cart_drawer::CartDrawer;
+use crate::components::scroll_progress::ScrollProgress;
 use crate::pages::home::HomePage;
 use crate::pages::game_detail::GameDetailPage;
 use crate::pages::search::SearchPage;
@@ -23,10 +24,12 @@ pub fn App() -> impl IntoView {
         leptos::prelude::Effect::new(|| {
             crate::components::animations::init_scroll_animations();
             crate::components::animations::init_navbar_scroll();
+            crate::components::animations::init_scroll_progress();
         });
     }
 
     view! {
+        <ScrollProgress />
         <NavBar set_search_open set_cart_open />
         <Router>
             <Routes fallback=|| "Page not found.">
@@ -63,7 +66,7 @@ pub fn shell(options: LeptosOptions) -> impl IntoView {
                 <link rel="stylesheet" href="/pkg/steam-store.css"/>
                 <title>"Steam Store"</title>
             </head>
-            <body>
+            <body class="noise-overlay">
                 <App/>
             </body>
         </html>

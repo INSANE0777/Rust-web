@@ -32,7 +32,7 @@ pub fn HeroCarousel(games: Vec<Game>) -> impl IntoView {
     };
 
     view! {
-        <div class="relative w-full h-[70vh] overflow-hidden hero-bg">
+        <div class="relative w-full h-[70vh] overflow-hidden hero-gradient-bg">
             // Slides
             <div class="relative w-full h-full">
                 {games.iter().enumerate().map(|(i, game)| {
@@ -56,6 +56,8 @@ pub fn HeroCarousel(games: Vec<Game>) -> impl IntoView {
                                 alt=title.clone()
                                 class="w-full h-full object-cover"
                             />
+                            // Cinematic vignette
+                            <div class="absolute inset-0 bg-gradient-to-r from-steam-deepest/80 via-transparent to-steam-deepest/80" />
                             <div class="absolute inset-0 bg-gradient-to-t from-steam-deepest via-steam-deepest/40 to-transparent" />
                             <div class="absolute bottom-12 left-12 right-12 max-w-2xl">
                                 <h2 class="text-4xl font-bold text-white mb-2">{title}</h2>

@@ -1,5 +1,6 @@
 use leptos::prelude::*;
 use crate::components::hero_carousel::HeroCarousel;
+use crate::components::stats_bar::StatsBar;
 use crate::components::game_card::GameCardMedium;
 use crate::components::section_header::SectionHeader;
 use crate::components::horizontal_scroller::HorizontalScroller;
@@ -71,6 +72,9 @@ pub fn HomePage() -> impl IntoView {
                     }).collect_view()}
                 </HorizontalScroller>
             </section>
+
+            // Platform Stats
+            <StatsBar />
 
             // Browse by Genre
             <section class="py-8 px-8">

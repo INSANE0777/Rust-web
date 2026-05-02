@@ -23,7 +23,20 @@ pub fn GameDetailPage(slug: String) -> impl IntoView {
     );
 
     view! {
-        <Suspense fallback=|| view! { <div class="min-h-screen bg-steam-deepest" /> }>
+        <Suspense fallback=|| view! {
+            <div class="min-h-screen bg-steam-deepest p-8">
+                <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <div class="lg:col-span-2">
+                        <div class="animate-shimmer rounded-lg h-[400px]" />
+                    </div>
+                    <div class="space-y-4">
+                        <div class="animate-shimmer rounded h-8 w-3/4" />
+                        <div class="animate-shimmer rounded h-4 w-1/2" />
+                        <div class="animate-shimmer rounded h-12 w-full" />
+                    </div>
+                </div>
+            </div>
+        }>
             {move || {
                 let slug = slug.clone();
                 Suspend::new(async move {

@@ -1,3 +1,71 @@
+/* === Animated gradient background === */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.hero-gradient-bg {
+  background: linear-gradient(-45deg, #0D1117, #1B2838, #2A475E, #0D1117);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+}
+
+/* === Gradient text effect === */
+.text-gradient {
+  background: linear-gradient(135deg, #66C0F4, #00F0FF, #B800FF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* === Glowing border on game cards === */
+.game-card {
+  position: relative;
+  transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+              box-shadow 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.game-card::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg, #66C0F4, #B800FF, #00F0FF);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.game-card:hover::before {
+  opacity: 1;
+}
+
+.game-card:hover {
+  transform: scale(1.02) translateY(-4px);
+  box-shadow: 0 0 30px rgba(102, 192, 244, 0.15),
+              0 0 60px rgba(184, 0, 255, 0.08),
+              0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* === Noise texture overlay === */
+.noise-overlay::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  pointer-events: none;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 256px 256px;
+}
+
 /* === Utility animations (non-scroll) === */
 
 @keyframes badgePulse {
@@ -20,17 +88,6 @@
   animation: shimmer 1.5s infinite;
 }
 
-.game-card {
-  transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94),
-              box-shadow 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-}
-
-.game-card:hover {
-  transform: scale(1.02) translateY(-4px);
-  box-shadow: 0 0 20px rgba(0, 240, 255, 0.12),
-              0 14px 40px rgba(0, 0, 0, 0.6);
-}
-
 .btn-primary {
   transition: box-shadow 0.3s ease, background-color 0.2s ease;
 }
@@ -51,54 +108,67 @@
 .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
 
 /* === Scroll-triggered animations via IntersectionObserver === */
+/* Strategy: elements start visible (no opacity:0 in CSS). When WASM loads,
+   IntersectionObserver marks them with data-animate-ready and resets them
+   to their hidden starting state. As they scroll into view, .visible
+   triggers the transition. This prevents empty pages during hydration. */
 
-/* Base state: hidden */
-[data-animate] {
-  opacity: 0;
+/* When observer is active, hide unseen elements */
+[data-animate][data-animate-ready]:not(.visible) {
   transition: opacity 0.6s ease-out, transform 0.6s ease-out;
 }
 
-/* Visible state: animate in */
-[data-animate].visible {
-  opacity: 1;
-}
-
 /* fade-up */
-[data-animate="fade-up"] {
+[data-animate="fade-up"][data-animate-ready]:not(.visible) {
+  opacity: 0;
   transform: translateY(30px);
 }
 [data-animate="fade-up"].visible {
+  opacity: 1;
   transform: translateY(0);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
 }
 
 /* slide-left */
-[data-animate="slide-left"] {
+[data-animate="slide-left"][data-animate-ready]:not(.visible) {
+  opacity: 0;
   transform: translateX(-40px);
 }
 [data-animate="slide-left"].visible {
+  opacity: 1;
   transform: translateX(0);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
 }
 
 /* slide-right */
-[data-animate="slide-right"] {
+[data-animate="slide-right"][data-animate-ready]:not(.visible) {
+  opacity: 0;
   transform: translateX(40px);
 }
 [data-animate="slide-right"].visible {
+  opacity: 1;
   transform: translateX(0);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
 }
 
 /* scale-in */
-[data-animate="scale-in"] {
+[data-animate="scale-in"][data-animate-ready]:not(.visible) {
+  opacity: 0;
   transform: scale(0.95);
 }
 [data-animate="scale-in"].visible {
+  opacity: 1;
   transform: scale(1);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
 }
 
-/* stagger-children: children animate one by one */
-[data-animate="stagger-children"] > * {
+/* stagger-children: parent marks ready, children animate */
+[data-animate="stagger-children"][data-animate-ready] > *:not(.visible) {
   opacity: 0;
   transform: translateY(20px);
+}
+[data-animate="stagger-children"] > *,
+[data-animate="stagger-children"].visible > * {
   transition: opacity 0.5s ease-out, transform 0.5s ease-out;
 }
 [data-animate="stagger-children"].visible > *:nth-child(1) { transition-delay: 0.0s; opacity: 1; transform: translateY(0); }
@@ -112,10 +182,12 @@
 [data-animate="stagger-children"].visible > *:nth-child(9) { transition-delay: 0.64s; opacity: 1; transform: translateY(0); }
 [data-animate="stagger-children"].visible > *:nth-child(10) { transition-delay: 0.72s; opacity: 1; transform: translateY(0); }
 
-/* text-reveal: characters animate in */
-[data-animate="text-reveal"] > span {
+/* text-reveal */
+[data-animate="text-reveal"][data-animate-ready] > span {
   opacity: 0;
   transform: translateY(10px);
+}
+[data-animate="text-reveal"] > span {
   display: inline-block;
   transition: opacity 0.3s ease-out, transform 0.3s ease-out;
 }
@@ -124,15 +196,12 @@
   transform: translateY(0);
 }
 
-/* parallax */
+/* parallax — always visible, just tracks scroll */
 [data-animate="parallax"] {
-  opacity: 1;
-  transform: none;
   will-change: transform;
 }
 
-/* counter (just fade in, actual counting done differently) */
+/* counter — always visible */
 [data-animate="counter"] {
-  opacity: 1;
-  transform: none;
+  /* no hiding needed */
 }

@@ -156,6 +156,7 @@ pub struct GameSummary {
     pub price: f64,
     pub discount_percent: Option<u8>,
     pub is_free: bool,
+    pub is_top_seller: bool,
     pub review_label: ReviewLabel,
     pub review_percent: u8,
 }
@@ -194,6 +195,7 @@ impl From<Game> for GameSummary {
             price: g.price,
             discount_percent: g.discount_percent,
             is_free: g.is_free,
+            is_top_seller: g.is_top_seller,
             review_label: g.review_score.label,
             review_percent: g.review_score.positive_percent,
         }

@@ -16,3 +16,5 @@ pub mod wishlist_button;
 pub mod filter_sidebar;
 pub mod icons;
 pub mod animations;
+pub mod scroll_progress;
+pub mod stats_bar;

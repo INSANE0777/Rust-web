@@ -31,11 +31,14 @@ pub fn init_scroll_animations() {
     )
     .unwrap();
 
-    // Observe all elements with data-animate
+    // Mark elements as ready (CSS hides them) then observe.
+    // Elements already in viewport get .visible immediately.
     if let Ok(elements) = document.query_selector_all("[data-animate]") {
         for i in 0..elements.length() {
             if let Some(el) = elements.get(i) {
                 let element: &web_sys::Element = el.unchecked_ref();
+                // Mark ready — CSS only hides after this attribute exists
+                let _ = element.set_attribute("data-animate-ready", "");
                 observer.observe(element);
             }
         }
@@ -89,9 +92,40 @@ pub fn init_navbar_scroll() {
     callback.forget();
 }
 
+/// Initialize scroll progress bar at the top of the page.
+#[cfg(feature = "hydrate")]
+pub fn init_scroll_progress() {
+    use wasm_bindgen::prelude::*;
+
+    let callback = Closure::wrap(Box::new(move || {
+        let window = web_sys::window().unwrap();
+        let document = window.document().unwrap();
+        let scroll_y = window.scroll_y().unwrap_or(0.0);
+        let body = document.body().unwrap();
+        let doc_height = body.scroll_height() as f64;
+        let win_height = window.inner_height().unwrap().as_f64().unwrap();
+        let progress = (scroll_y / (doc_height - win_height)) * 100.0;
+
+        if let Some(el) = document.get_element_by_id("scroll-progress") {
+            el.set_attribute("style", &format!(
+                "width: {:.1}%; background: linear-gradient(90deg, #66C0F4, #00F0FF, #B800FF); height: 3px; position: fixed; top: 0; left: 0; z-index: 9999; transition: width 0.15s;",
+                progress.min(100.0)
+            )).ok();
+        }
+    }) as Box<dyn FnMut()>);
+
+    web_sys::window().unwrap()
+        .add_event_listener_with_callback("scroll", callback.as_ref().unchecked_ref())
+        .ok();
+    callback.forget();
+}
+
 /// No-op stubs for SSR builds where web-sys is not available.
 #[cfg(not(feature = "hydrate"))]
 pub fn init_scroll_animations() {}
 
 #[cfg(not(feature = "hydrate"))]
 pub fn init_navbar_scroll() {}
+
+#[cfg(not(feature = "hydrate"))]
+pub fn init_scroll_progress() {}

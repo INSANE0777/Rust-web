@@ -64,15 +64,33 @@ pub fn GameCardMedium(game: GameSummary) -> impl IntoView {
     let discount_percent = game.discount_percent;
     let is_free = game.is_free;
 
+    let is_top_seller = game.is_top_seller;
+
     view! {
         <A href=format!("/game/{slug}")>
-            <div class="game-card bg-steam-surface rounded-lg overflow-hidden cursor-pointer w-64 flex-shrink-0">
+            <div class="game-card bg-steam-surface rounded-lg overflow-hidden cursor-pointer w-64 flex-shrink-0 relative">
                 <img
                     src=small_capsule
                     alt=title.clone()
                     class="w-full h-auto object-cover"
                     loading="lazy"
                 />
+                {if is_top_seller {
+                    view! {
+                        <span class="absolute top-2 left-2 bg-steam-accent/90 text-white text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider backdrop-blur-sm">
+                            "Top Seller"
+                        </span>
+                    }.into_any()
+                } else if discount_percent.is_some() {
+                    let pct = discount_percent.unwrap();
+                    view! {
+                        <span class="absolute top-2 right-2 bg-steam-green text-white text-[10px] font-bold px-2 py-0.5 rounded-full animate-badge-pulse">
+                            {format!("-{}%", pct)}
+                        </span>
+                    }.into_any()
+                } else {
+                    view! { <span /> }.into_any()
+                }}
                 <div class="p-3">
                     <h3 class="text-white font-medium text-sm truncate mb-1">{title}</h3>
                     <div class="flex items-center gap-2 mb-2">
