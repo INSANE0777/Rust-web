@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@source "../src/**/*.rs";
+
+@theme {
+  --color-steam-deepest: #0D1117;
+  --color-steam-surface: #1B2838;
+  --color-steam-elevated: #2A475E;
+  --color-steam-accent: #66C0F4;
+  --color-steam-accent-glow: #66C0F480;
+  --color-steam-green: #4C6B22;
+  --color-steam-green-bright: #A4D007;
+  --color-steam-neon: #00F0FF;
+  --color-steam-purple: #B800FF;
+  --color-steam-text-primary: #C7D5E0;
+  --color-steam-text-secondary: #8F98A0;
+  --color-steam-text-muted: #556772;
+  --color-steam-review-positive: #66C0F4;
+  --color-steam-review-mixed: #B9A044;
+  --color-steam-review-negative: #C35C2C;
+
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-steam-deepest text-steam-text-primary font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: rgba(27, 40, 56, 0.75);
+    backdrop-filter: blur(12px) saturate(1.5);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+}

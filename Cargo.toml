@@ -1,0 +1,47 @@
+[package]
+name = "steam-store"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+leptos = { version = "0.7", features = [] }
+leptos_meta = { version = "0.7", features = [] }
+leptos_router = { version = "0.7", features = [] }
+leptos_axum = { version = "0.7", optional = true }
+axum = { version = "0.7", features = ["macros"], optional = true }
+tokio = { version = "1", features = ["rt-multi-thread", "macros"], optional = true }
+tower = { version = "0.5", optional = true }
+tower-http = { version = "0.6", features = ["fs", "compression-gzip", "cors"], optional = true }
+console_error_panic_hook = "0.1"
+wasm-bindgen = "=0.2.100"
+serde = { version = "1", features = ["derive"] }
+web-sys = { version = "0.3", features = [
+    "Window", "Document", "Element", "HtmlElement",
+    "IntersectionObserver", "IntersectionObserverEntry",
+    "IntersectionObserverInit", "ScrollBehavior",
+    "ScrollToOptions", "MediaQueryList",
+], optional = true }
+
+[features]
+hydrate = ["leptos/hydrate", "web-sys"]
+ssr = [
+    "dep:axum", "dep:tokio", "dep:tower", "dep:tower-http",
+    "dep:leptos_axum",
+    "leptos/ssr",
+    "leptos_meta/ssr",
+    "leptos_router/ssr",
+]
+
+[package.metadata.leptos]
+output-name = "steam-store"
+site-root = "target/site"
+site-pkg-dir = "pkg"
+style-file = "style/tailwind.css"
+tailwind-input-file = "style/tailwind.css"
+tailwind-config-file = "tailwind.config.js"
+browserquery = "defaults"
+reload-port = 3001
+site-addr = "127.0.0.1:3000"
