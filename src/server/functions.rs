@@ -1,7 +1,10 @@
 use leptos::prelude::*;
 use crate::data::model::*;
+#[cfg(feature = "ssr")]
 use crate::data::games;
+#[cfg(feature = "ssr")]
 use crate::data::categories::games_for_category;
+#[cfg(feature = "ssr")]
 use crate::server::state::AppState;
 
 #[server(GetFeatured, "/api")]
