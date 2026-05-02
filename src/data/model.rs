@@ -181,3 +181,21 @@ pub enum SortBy {
     ReleaseDate,
     Reviews,
 }
+
+impl From<Game> for GameSummary {
+    fn from(g: Game) -> Self {
+        Self {
+            id: g.id,
+            title: g.title,
+            slug: g.slug,
+            small_capsule: g.small_capsule,
+            tags: g.tags,
+            platforms: g.platforms,
+            price: g.price,
+            discount_percent: g.discount_percent,
+            is_free: g.is_free,
+            review_label: g.review_score.label,
+            review_percent: g.review_score.positive_percent,
+        }
+    }
+}
