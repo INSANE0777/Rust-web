@@ -172,7 +172,7 @@ pub struct WishlistItem {
     pub added_date: String,
 }
 
-#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 pub enum SortBy {
     Relevance,
     Name,
