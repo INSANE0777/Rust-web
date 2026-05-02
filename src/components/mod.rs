@@ -14,3 +14,4 @@ pub mod media_carousel;
 pub mod cart_drawer;
 pub mod wishlist_button;
 pub mod filter_sidebar;
+pub mod icons;
