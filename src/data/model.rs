@@ -169,6 +169,7 @@ pub struct CartItem {
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct WishlistItem {
     pub game_id: u32,
+    pub added_date: String,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
