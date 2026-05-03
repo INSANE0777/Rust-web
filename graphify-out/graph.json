@@ -1,0 +1,2654 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {
+    "hyperedges": [
+      {
+        "id": "ssr_islands_arch",
+        "label": "SSR + Islands Rendering Architecture",
+        "nodes": [
+          "spec_leptos_ssr",
+          "spec_axum_backend",
+          "spec_cargo_leptos",
+          "spec_component_lib"
+        ],
+        "relation": "implement",
+        "confidence": "EXTRACTED",
+        "confidence_score": 1.0,
+        "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md"
+      },
+      {
+        "id": "awwwards_visual",
+        "label": "Awwwards Visual Design System",
+        "nodes": [
+          "spec_color_palette",
+          "spec_glassmorphism",
+          "spec_neon_glow",
+          "spec_gradient_mesh"
+        ],
+        "relation": "form",
+        "confidence": "EXTRACTED",
+        "confidence_score": 1.0,
+        "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md"
+      },
+      {
+        "id": "game_data_eco",
+        "label": "Game Data and State Ecosystem",
+        "nodes": [
+          "spec_game_data_model",
+          "spec_in_memory_store",
+          "spec_session_state",
+          "spec_server_fns"
+        ],
+        "relation": "participate_in",
+        "confidence": "EXTRACTED",
+        "confidence_score": 1.0,
+        "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md"
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "label": "tailwind.config.js",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\tailwind.config.js",
+      "source_location": "L1",
+      "id": "tailwind_config_js",
+      "community": 25,
+      "norm_label": "tailwind.config.js"
+    },
+    {
+      "label": "app.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\app.rs",
+      "source_location": "L1",
+      "id": "src_app_rs",
+      "community": 6,
+      "norm_label": "app.rs"
+    },
+    {
+      "label": "App()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\app.rs",
+      "source_location": "L15",
+      "id": "app_app",
+      "community": 6,
+      "norm_label": "app()"
+    },
+    {
+      "label": "shell()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\app.rs",
+      "source_location": "L45",
+      "id": "app_shell",
+      "community": 6,
+      "norm_label": "shell()"
+    },
+    {
+      "label": "lib.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\lib.rs",
+      "source_location": "L1",
+      "id": "src_lib_rs",
+      "community": 13,
+      "norm_label": "lib.rs"
+    },
+    {
+      "label": "hydrate()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\lib.rs",
+      "source_location": "L9",
+      "id": "lib_hydrate",
+      "community": 13,
+      "norm_label": "hydrate()"
+    },
+    {
+      "label": "main.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\main.rs",
+      "source_location": "L1",
+      "id": "src_main_rs",
+      "community": 6,
+      "norm_label": "main.rs"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\main.rs",
+      "source_location": "L3",
+      "id": "main_main",
+      "community": 6,
+      "norm_label": "main()"
+    },
+    {
+      "label": "cart_drawer.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\cart_drawer.rs",
+      "source_location": "L1",
+      "id": "src_components_cart_drawer_rs",
+      "community": 0,
+      "norm_label": "cart_drawer.rs"
+    },
+    {
+      "label": "CartDrawer()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\cart_drawer.rs",
+      "source_location": "L8",
+      "id": "cart_drawer_cartdrawer",
+      "community": 0,
+      "norm_label": "cartdrawer()"
+    },
+    {
+      "label": "filter_sidebar.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\filter_sidebar.rs",
+      "source_location": "L1",
+      "id": "src_components_filter_sidebar_rs",
+      "community": 3,
+      "norm_label": "filter_sidebar.rs"
+    },
+    {
+      "label": "FilterState",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\filter_sidebar.rs",
+      "source_location": "L5",
+      "id": "filter_sidebar_filterstate",
+      "community": 3,
+      "norm_label": "filterstate"
+    },
+    {
+      "label": ".default()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\filter_sidebar.rs",
+      "source_location": "L14",
+      "id": "filter_sidebar_filterstate_default",
+      "community": 3,
+      "norm_label": ".default()"
+    },
+    {
+      "label": "FilterSidebar()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\filter_sidebar.rs",
+      "source_location": "L31",
+      "id": "filter_sidebar_filtersidebar",
+      "community": 3,
+      "norm_label": "filtersidebar()"
+    },
+    {
+      "label": "footer.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\footer.rs",
+      "source_location": "L1",
+      "id": "src_components_footer_rs",
+      "community": 14,
+      "norm_label": "footer.rs"
+    },
+    {
+      "label": "Footer()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\footer.rs",
+      "source_location": "L4",
+      "id": "footer_footer",
+      "community": 14,
+      "norm_label": "footer()"
+    },
+    {
+      "label": "game_card.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\game_card.rs",
+      "source_location": "L1",
+      "id": "src_components_game_card_rs",
+      "community": 8,
+      "norm_label": "game_card.rs"
+    },
+    {
+      "label": "GameCardLarge()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\game_card.rs",
+      "source_location": "L9",
+      "id": "game_card_gamecardlarge",
+      "community": 8,
+      "norm_label": "gamecardlarge()"
+    },
+    {
+      "label": "GameCardMedium()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\game_card.rs",
+      "source_location": "L58",
+      "id": "game_card_gamecardmedium",
+      "community": 8,
+      "norm_label": "gamecardmedium()"
+    },
+    {
+      "label": "GameCardSmall()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\game_card.rs",
+      "source_location": "L93",
+      "id": "game_card_gamecardsmall",
+      "community": 8,
+      "norm_label": "gamecardsmall()"
+    },
+    {
+      "label": "hero_carousel.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\hero_carousel.rs",
+      "source_location": "L1",
+      "id": "src_components_hero_carousel_rs",
+      "community": 15,
+      "norm_label": "hero_carousel.rs"
+    },
+    {
+      "label": "HeroCarousel()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\hero_carousel.rs",
+      "source_location": "L8",
+      "id": "hero_carousel_herocarousel",
+      "community": 15,
+      "norm_label": "herocarousel()"
+    },
+    {
+      "label": "horizontal_scroller.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\horizontal_scroller.rs",
+      "source_location": "L1",
+      "id": "src_components_horizontal_scroller_rs",
+      "community": 16,
+      "norm_label": "horizontal_scroller.rs"
+    },
+    {
+      "label": "HorizontalScroller()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\horizontal_scroller.rs",
+      "source_location": "L4",
+      "id": "horizontal_scroller_horizontalscroller",
+      "community": 16,
+      "norm_label": "horizontalscroller()"
+    },
+    {
+      "label": "loading_skeleton.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\loading_skeleton.rs",
+      "source_location": "L1",
+      "id": "src_components_loading_skeleton_rs",
+      "community": 17,
+      "norm_label": "loading_skeleton.rs"
+    },
+    {
+      "label": "LoadingSkeleton()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\loading_skeleton.rs",
+      "source_location": "L4",
+      "id": "loading_skeleton_loadingskeleton",
+      "community": 17,
+      "norm_label": "loadingskeleton()"
+    },
+    {
+      "label": "media_carousel.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\media_carousel.rs",
+      "source_location": "L1",
+      "id": "src_components_media_carousel_rs",
+      "community": 18,
+      "norm_label": "media_carousel.rs"
+    },
+    {
+      "label": "MediaCarousel()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\media_carousel.rs",
+      "source_location": "L4",
+      "id": "media_carousel_mediacarousel",
+      "community": 18,
+      "norm_label": "mediacarousel()"
+    },
+    {
+      "label": "mod.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\mod.rs",
+      "source_location": "L1",
+      "id": "src_components_mod_rs",
+      "community": 26,
+      "norm_label": "mod.rs"
+    },
+    {
+      "label": "navbar.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\navbar.rs",
+      "source_location": "L1",
+      "id": "src_components_navbar_rs",
+      "community": 19,
+      "norm_label": "navbar.rs"
+    },
+    {
+      "label": "NavBar()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\navbar.rs",
+      "source_location": "L4",
+      "id": "navbar_navbar",
+      "community": 19,
+      "norm_label": "navbar()"
+    },
+    {
+      "label": "platform_icons.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\platform_icons.rs",
+      "source_location": "L1",
+      "id": "src_components_platform_icons_rs",
+      "community": 20,
+      "norm_label": "platform_icons.rs"
+    },
+    {
+      "label": "PlatformIcons()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\platform_icons.rs",
+      "source_location": "L5",
+      "id": "platform_icons_platformicons",
+      "community": 20,
+      "norm_label": "platformicons()"
+    },
+    {
+      "label": "price_display.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\price_display.rs",
+      "source_location": "L1",
+      "id": "src_components_price_display_rs",
+      "community": 21,
+      "norm_label": "price_display.rs"
+    },
+    {
+      "label": "PriceDisplay()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\price_display.rs",
+      "source_location": "L4",
+      "id": "price_display_pricedisplay",
+      "community": 21,
+      "norm_label": "pricedisplay()"
+    },
+    {
+      "label": "review_score.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\review_score.rs",
+      "source_location": "L1",
+      "id": "src_components_review_score_rs",
+      "community": 11,
+      "norm_label": "review_score.rs"
+    },
+    {
+      "label": "ReviewScoreBar()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\review_score.rs",
+      "source_location": "L5",
+      "id": "review_score_reviewscorebar",
+      "community": 11,
+      "norm_label": "reviewscorebar()"
+    },
+    {
+      "label": "ReviewLabelDisplay()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\review_score.rs",
+      "source_location": "L23",
+      "id": "review_score_reviewlabeldisplay",
+      "community": 11,
+      "norm_label": "reviewlabeldisplay()"
+    },
+    {
+      "label": "search_overlay.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\search_overlay.rs",
+      "source_location": "L1",
+      "id": "src_components_search_overlay_rs",
+      "community": 0,
+      "norm_label": "search_overlay.rs"
+    },
+    {
+      "label": "SearchOverlay()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\search_overlay.rs",
+      "source_location": "L7",
+      "id": "search_overlay_searchoverlay",
+      "community": 0,
+      "norm_label": "searchoverlay()"
+    },
+    {
+      "label": "section_header.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\section_header.rs",
+      "source_location": "L1",
+      "id": "src_components_section_header_rs",
+      "community": 22,
+      "norm_label": "section_header.rs"
+    },
+    {
+      "label": "SectionHeader()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\section_header.rs",
+      "source_location": "L4",
+      "id": "section_header_sectionheader",
+      "community": 22,
+      "norm_label": "sectionheader()"
+    },
+    {
+      "label": "system_requirements.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\system_requirements.rs",
+      "source_location": "L1",
+      "id": "src_components_system_requirements_rs",
+      "community": 23,
+      "norm_label": "system_requirements.rs"
+    },
+    {
+      "label": "SystemRequirementsDisplay()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\system_requirements.rs",
+      "source_location": "L5",
+      "id": "system_requirements_systemrequirementsdisplay",
+      "community": 23,
+      "norm_label": "systemrequirementsdisplay()"
+    },
+    {
+      "label": "wishlist_button.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\wishlist_button.rs",
+      "source_location": "L1",
+      "id": "src_components_wishlist_button_rs",
+      "community": 0,
+      "norm_label": "wishlist_button.rs"
+    },
+    {
+      "label": "WishlistButton()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\components\\wishlist_button.rs",
+      "source_location": "L4",
+      "id": "wishlist_button_wishlistbutton",
+      "community": 0,
+      "norm_label": "wishlistbutton()"
+    },
+    {
+      "label": "categories.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\categories.rs",
+      "source_location": "L1",
+      "id": "src_data_categories_rs",
+      "community": 2,
+      "norm_label": "categories.rs"
+    },
+    {
+      "label": "Category",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\categories.rs",
+      "source_location": "L4",
+      "id": "categories_category",
+      "community": 2,
+      "norm_label": "category"
+    },
+    {
+      "label": "all_categories()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\categories.rs",
+      "source_location": "L11",
+      "id": "categories_all_categories",
+      "community": 2,
+      "norm_label": "all_categories()"
+    },
+    {
+      "label": "games_for_category()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\categories.rs",
+      "source_location": "L34",
+      "id": "categories_games_for_category",
+      "community": 2,
+      "norm_label": "games_for_category()"
+    },
+    {
+      "label": "has_tag()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\categories.rs",
+      "source_location": "L57",
+      "id": "categories_has_tag",
+      "community": 2,
+      "norm_label": "has_tag()"
+    },
+    {
+      "label": "games.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\games.rs",
+      "source_location": "L1",
+      "id": "src_data_games_rs",
+      "community": 1,
+      "norm_label": "games.rs"
+    },
+    {
+      "label": "img()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\games.rs",
+      "source_location": "L3",
+      "id": "games_img",
+      "community": 1,
+      "norm_label": "img()"
+    },
+    {
+      "label": "make_req()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\games.rs",
+      "source_location": "L10",
+      "id": "games_make_req",
+      "community": 1,
+      "norm_label": "make_req()"
+    },
+    {
+      "label": "make_review()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\games.rs",
+      "source_location": "L20",
+      "id": "games_make_review",
+      "community": 2,
+      "norm_label": "make_review()"
+    },
+    {
+      "label": "all_games()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\games.rs",
+      "source_location": "L31",
+      "id": "games_all_games",
+      "community": 1,
+      "norm_label": "all_games()"
+    },
+    {
+      "label": "get_game_by_slug()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\games.rs",
+      "source_location": "L1524",
+      "id": "games_get_game_by_slug",
+      "community": 1,
+      "norm_label": "get_game_by_slug()"
+    },
+    {
+      "label": "get_game_by_id()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\games.rs",
+      "source_location": "L1529",
+      "id": "games_get_game_by_id",
+      "community": 1,
+      "norm_label": "get_game_by_id()"
+    },
+    {
+      "label": "get_featured_games()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\games.rs",
+      "source_location": "L1534",
+      "id": "games_get_featured_games",
+      "community": 1,
+      "norm_label": "get_featured_games()"
+    },
+    {
+      "label": "mod.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\mod.rs",
+      "source_location": "L1",
+      "id": "src_data_mod_rs",
+      "community": 27,
+      "norm_label": "mod.rs"
+    },
+    {
+      "label": "model.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L1",
+      "id": "src_data_model_rs",
+      "community": 4,
+      "norm_label": "model.rs"
+    },
+    {
+      "label": "Platform",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L4",
+      "id": "model_platform",
+      "community": 4,
+      "norm_label": "platform"
+    },
+    {
+      "label": "ReviewLabel",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L11",
+      "id": "model_reviewlabel",
+      "community": 2,
+      "norm_label": "reviewlabel"
+    },
+    {
+      "label": ".from_score()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L24",
+      "id": "model_reviewlabel_from_score",
+      "community": 2,
+      "norm_label": ".from_score()"
+    },
+    {
+      "label": ".as_str()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L39",
+      "id": "model_reviewlabel_as_str",
+      "community": 2,
+      "norm_label": ".as_str()"
+    },
+    {
+      "label": ".color_class()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L53",
+      "id": "model_reviewlabel_color_class",
+      "community": 2,
+      "norm_label": ".color_class()"
+    },
+    {
+      "label": "ReviewScore",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L65",
+      "id": "model_reviewscore",
+      "community": 4,
+      "norm_label": "reviewscore"
+    },
+    {
+      "label": "Requirements",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L73",
+      "id": "model_requirements",
+      "community": 4,
+      "norm_label": "requirements"
+    },
+    {
+      "label": "SystemRequirements",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L82",
+      "id": "model_systemrequirements",
+      "community": 4,
+      "norm_label": "systemrequirements"
+    },
+    {
+      "label": "Dlc",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L88",
+      "id": "model_dlc",
+      "community": 4,
+      "norm_label": "dlc"
+    },
+    {
+      "label": "Game",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L97",
+      "id": "model_game",
+      "community": 3,
+      "norm_label": "game"
+    },
+    {
+      "label": ".sale_price()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L124",
+      "id": "model_game_sale_price",
+      "community": 3,
+      "norm_label": ".sale_price()"
+    },
+    {
+      "label": ".display_price()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L131",
+      "id": "model_game_display_price",
+      "community": 3,
+      "norm_label": ".display_price()"
+    },
+    {
+      "label": ".original_price_display()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L139",
+      "id": "model_game_original_price_display",
+      "community": 3,
+      "norm_label": ".original_price_display()"
+    },
+    {
+      "label": "GameSummary",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L149",
+      "id": "model_gamesummary",
+      "community": 4,
+      "norm_label": "gamesummary"
+    },
+    {
+      "label": "CartItem",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L164",
+      "id": "model_cartitem",
+      "community": 4,
+      "norm_label": "cartitem"
+    },
+    {
+      "label": "WishlistItem",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L170",
+      "id": "model_wishlistitem",
+      "community": 4,
+      "norm_label": "wishlistitem"
+    },
+    {
+      "label": "SortBy",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L176",
+      "id": "model_sortby",
+      "community": 4,
+      "norm_label": "sortby"
+    },
+    {
+      "label": ".from()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L186",
+      "id": "model_gamesummary_from",
+      "community": 4,
+      "norm_label": ".from()"
+    },
+    {
+      "label": "category.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\pages\\category.rs",
+      "source_location": "L1",
+      "id": "src_pages_category_rs",
+      "community": 2,
+      "norm_label": "category.rs"
+    },
+    {
+      "label": "CategoryPage()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\pages\\category.rs",
+      "source_location": "L7",
+      "id": "category_categorypage",
+      "community": 2,
+      "norm_label": "categorypage()"
+    },
+    {
+      "label": "game_detail.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\pages\\game_detail.rs",
+      "source_location": "L1",
+      "id": "src_pages_game_detail_rs",
+      "community": 1,
+      "norm_label": "game_detail.rs"
+    },
+    {
+      "label": "GameDetailPage()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\pages\\game_detail.rs",
+      "source_location": "L17",
+      "id": "game_detail_gamedetailpage",
+      "community": 1,
+      "norm_label": "gamedetailpage()"
+    },
+    {
+      "label": "home.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\pages\\home.rs",
+      "source_location": "L1",
+      "id": "src_pages_home_rs",
+      "community": 1,
+      "norm_label": "home.rs"
+    },
+    {
+      "label": "HomePage()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\pages\\home.rs",
+      "source_location": "L11",
+      "id": "home_homepage",
+      "community": 1,
+      "norm_label": "homepage()"
+    },
+    {
+      "label": "mod.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\pages\\mod.rs",
+      "source_location": "L1",
+      "id": "src_pages_mod_rs",
+      "community": 28,
+      "norm_label": "mod.rs"
+    },
+    {
+      "label": "search.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\pages\\search.rs",
+      "source_location": "L1",
+      "id": "src_pages_search_rs",
+      "community": 3,
+      "norm_label": "search.rs"
+    },
+    {
+      "label": "SearchPage()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\pages\\search.rs",
+      "source_location": "L8",
+      "id": "search_searchpage",
+      "community": 3,
+      "norm_label": "searchpage()"
+    },
+    {
+      "label": "wishlist.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\pages\\wishlist.rs",
+      "source_location": "L1",
+      "id": "src_pages_wishlist_rs",
+      "community": 0,
+      "norm_label": "wishlist.rs"
+    },
+    {
+      "label": "WishlistPage()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\pages\\wishlist.rs",
+      "source_location": "L8",
+      "id": "wishlist_wishlistpage",
+      "community": 0,
+      "norm_label": "wishlistpage()"
+    },
+    {
+      "label": "functions.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L1",
+      "id": "src_server_functions_rs",
+      "community": 0,
+      "norm_label": "functions.rs"
+    },
+    {
+      "label": "get_featured()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L11",
+      "id": "functions_get_featured",
+      "community": 0,
+      "norm_label": "get_featured()"
+    },
+    {
+      "label": "get_game_detail()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L22",
+      "id": "functions_get_game_detail",
+      "community": 1,
+      "norm_label": "get_game_detail()"
+    },
+    {
+      "label": "search_games()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L28",
+      "id": "functions_search_games",
+      "community": 0,
+      "norm_label": "search_games()"
+    },
+    {
+      "label": "get_category_games()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L43",
+      "id": "functions_get_category_games",
+      "community": 3,
+      "norm_label": "get_category_games()"
+    },
+    {
+      "label": "add_to_cart()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L72",
+      "id": "functions_add_to_cart",
+      "community": 0,
+      "norm_label": "add_to_cart()"
+    },
+    {
+      "label": "remove_from_cart()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L85",
+      "id": "functions_remove_from_cart",
+      "community": 0,
+      "norm_label": "remove_from_cart()"
+    },
+    {
+      "label": "get_cart()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L99",
+      "id": "functions_get_cart",
+      "community": 0,
+      "norm_label": "get_cart()"
+    },
+    {
+      "label": "toggle_wishlist()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L108",
+      "id": "functions_toggle_wishlist",
+      "community": 0,
+      "norm_label": "toggle_wishlist()"
+    },
+    {
+      "label": "get_wishlist()",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L127",
+      "id": "functions_get_wishlist",
+      "community": 0,
+      "norm_label": "get_wishlist()"
+    },
+    {
+      "label": "mod.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\server\\mod.rs",
+      "source_location": "L1",
+      "id": "src_server_mod_rs",
+      "community": 29,
+      "norm_label": "mod.rs"
+    },
+    {
+      "label": "state.rs",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\server\\state.rs",
+      "source_location": "L1",
+      "id": "src_server_state_rs",
+      "community": 24,
+      "norm_label": "state.rs"
+    },
+    {
+      "label": "AppState",
+      "file_type": "code",
+      "source_file": "A:\\web-rust\\src\\server\\state.rs",
+      "source_location": "L7",
+      "id": "state_appstate",
+      "community": 24,
+      "norm_label": "appstate"
+    },
+    {
+      "label": "Leptos SSR + Islands Architecture",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_leptos_ssr",
+      "community": 5,
+      "norm_label": "leptos ssr + islands architecture"
+    },
+    {
+      "label": "Axum Backend",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_axum_backend",
+      "community": 5,
+      "norm_label": "axum backend"
+    },
+    {
+      "label": "Tailwind CSS 4 + Custom CSS",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_tailwind_css",
+      "community": 30,
+      "norm_label": "tailwind css 4 + custom css"
+    },
+    {
+      "label": "cargo-leptos Build Tool",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_cargo_leptos",
+      "community": 5,
+      "norm_label": "cargo-leptos build tool"
+    },
+    {
+      "label": "Game Data Model",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_game_data_model",
+      "community": 12,
+      "norm_label": "game data model"
+    },
+    {
+      "label": "Visual Design System - Color Palette",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_color_palette",
+      "community": 7,
+      "norm_label": "visual design system - color palette"
+    },
+    {
+      "label": "Glassmorphism",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_glassmorphism",
+      "community": 7,
+      "norm_label": "glassmorphism"
+    },
+    {
+      "label": "Neon Glow Effects",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_neon_glow",
+      "community": 7,
+      "norm_label": "neon glow effects"
+    },
+    {
+      "label": "Gradient Mesh Backgrounds",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_gradient_mesh",
+      "community": 31,
+      "norm_label": "gradient mesh backgrounds"
+    },
+    {
+      "label": "Homepage",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_homepage",
+      "community": 10,
+      "norm_label": "homepage"
+    },
+    {
+      "label": "Game Detail Page",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_game_detail",
+      "community": 10,
+      "norm_label": "game detail page"
+    },
+    {
+      "label": "Search / Browse Page",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_search_browse",
+      "community": 32,
+      "norm_label": "search / browse page"
+    },
+    {
+      "label": "Cart Drawer",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_cart_drawer",
+      "community": 33,
+      "norm_label": "cart drawer"
+    },
+    {
+      "label": "Wishlist Page",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_wishlist",
+      "community": 34,
+      "norm_label": "wishlist page"
+    },
+    {
+      "label": "Server Functions",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_server_fns",
+      "community": 9,
+      "norm_label": "server functions"
+    },
+    {
+      "label": "Component Library",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_component_lib",
+      "community": 5,
+      "norm_label": "component library"
+    },
+    {
+      "label": "CSS-Driven Animations",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_css_animations",
+      "community": 7,
+      "norm_label": "css-driven animations"
+    },
+    {
+      "label": "In-Memory Data Store",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_in_memory_store",
+      "community": 9,
+      "norm_label": "in-memory data store"
+    },
+    {
+      "label": "Session-Based Cart + Wishlist State",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_session_state",
+      "community": 9,
+      "norm_label": "session-based cart + wishlist state"
+    },
+    {
+      "label": "Review Score System",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_review_system",
+      "community": 12,
+      "norm_label": "review score system"
+    },
+    {
+      "label": "Hero Carousel",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_hero_carousel",
+      "community": 10,
+      "norm_label": "hero carousel"
+    },
+    {
+      "label": "Media Carousel",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_media_carousel",
+      "community": 10,
+      "norm_label": "media carousel"
+    },
+    {
+      "label": "Filter Sidebar",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_filter_sidebar",
+      "community": 35,
+      "norm_label": "filter sidebar"
+    },
+    {
+      "label": "Search Overlay",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_search_overlay",
+      "community": 36,
+      "norm_label": "search overlay"
+    },
+    {
+      "label": "Wishlist Button",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_wishlist_button",
+      "community": 37,
+      "norm_label": "wishlist button"
+    },
+    {
+      "label": "tower-http Middleware",
+      "file_type": "document",
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "id": "spec_tower_http",
+      "community": 5,
+      "norm_label": "tower-http middleware"
+    },
+    {
+      "label": "Implementation Plan",
+      "file_type": "document",
+      "source_file": "docs/superpowers/plans/2026-05-02-steam-store.md",
+      "id": "plan_implementation",
+      "community": 5,
+      "norm_label": "implementation plan"
+    },
+    {
+      "label": "Task 1: Project Scaffolding",
+      "file_type": "document",
+      "source_file": "docs/superpowers/plans/2026-05-02-steam-store.md",
+      "id": "plan_task1",
+      "community": 38,
+      "norm_label": "task 1: project scaffolding"
+    },
+    {
+      "label": "Task 2: Game Data",
+      "file_type": "document",
+      "source_file": "docs/superpowers/plans/2026-05-02-steam-store.md",
+      "id": "plan_task2",
+      "community": 12,
+      "norm_label": "task 2: game data"
+    },
+    {
+      "label": "Task 3: Server Functions",
+      "file_type": "document",
+      "source_file": "docs/superpowers/plans/2026-05-02-steam-store.md",
+      "id": "plan_task3",
+      "community": 9,
+      "norm_label": "task 3: server functions"
+    },
+    {
+      "label": "Task 4: Shared UI Components",
+      "file_type": "document",
+      "source_file": "docs/superpowers/plans/2026-05-02-steam-store.md",
+      "id": "plan_task4",
+      "community": 5,
+      "norm_label": "task 4: shared ui components"
+    },
+    {
+      "label": "Task 5: Game Cards + Animations",
+      "file_type": "document",
+      "source_file": "docs/superpowers/plans/2026-05-02-steam-store.md",
+      "id": "plan_task5",
+      "community": 7,
+      "norm_label": "task 5: game cards + animations"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\app.rs",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_src": "src_app_rs",
+      "_tgt": "app_app",
+      "source": "src_app_rs",
+      "target": "app_app",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\app.rs",
+      "source_location": "L45",
+      "weight": 1.0,
+      "_src": "src_app_rs",
+      "_tgt": "app_shell",
+      "source": "src_app_rs",
+      "target": "app_shell",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\main.rs",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_src": "main_main",
+      "_tgt": "app_shell",
+      "source": "app_shell",
+      "target": "main_main"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\lib.rs",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_src": "src_lib_rs",
+      "_tgt": "lib_hydrate",
+      "source": "src_lib_rs",
+      "target": "lib_hydrate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\main.rs",
+      "source_location": "L47",
+      "weight": 1.0,
+      "_src": "src_main_rs",
+      "_tgt": "main_main",
+      "source": "src_main_rs",
+      "target": "main_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\components\\cart_drawer.rs",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_src": "src_components_cart_drawer_rs",
+      "_tgt": "cart_drawer_cartdrawer",
+      "source": "src_components_cart_drawer_rs",
+      "target": "cart_drawer_cartdrawer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\components\\cart_drawer.rs",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_src": "cart_drawer_cartdrawer",
+      "_tgt": "functions_get_cart",
+      "source": "cart_drawer_cartdrawer",
+      "target": "functions_get_cart"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\components\\cart_drawer.rs",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_src": "cart_drawer_cartdrawer",
+      "_tgt": "functions_remove_from_cart",
+      "source": "cart_drawer_cartdrawer",
+      "target": "functions_remove_from_cart"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\components\\filter_sidebar.rs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "src_components_filter_sidebar_rs",
+      "_tgt": "filter_sidebar_filterstate",
+      "source": "src_components_filter_sidebar_rs",
+      "target": "filter_sidebar_filterstate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\components\\filter_sidebar.rs",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_src": "src_components_filter_sidebar_rs",
+      "_tgt": "filter_sidebar_filtersidebar",
+      "source": "src_components_filter_sidebar_rs",
+      "target": "filter_sidebar_filtersidebar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\components\\filter_sidebar.rs",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_src": "filter_sidebar_filterstate",
+      "_tgt": "filter_sidebar_filterstate_default",
+      "source": "filter_sidebar_filterstate",
+      "target": "filter_sidebar_filterstate_default",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\pages\\search.rs",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_src": "search_searchpage",
+      "_tgt": "filter_sidebar_filterstate_default",
+      "source": "filter_sidebar_filterstate_default",
+      "target": "search_searchpage"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\components\\footer.rs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_src": "src_components_footer_rs",
+      "_tgt": "footer_footer",
+      "source": "src_components_footer_rs",
+      "target": "footer_footer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\components\\game_card.rs",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_src": "src_components_game_card_rs",
+      "_tgt": "game_card_gamecardlarge",
+      "source": "src_components_game_card_rs",
+      "target": "game_card_gamecardlarge",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\components\\game_card.rs",
+      "source_location": "L58",
+      "weight": 1.0,
+      "_src": "src_components_game_card_rs",
+      "_tgt": "game_card_gamecardmedium",
+      "source": "src_components_game_card_rs",
+      "target": "game_card_gamecardmedium",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\components\\game_card.rs",
+      "source_location": "L93",
+      "weight": 1.0,
+      "_src": "src_components_game_card_rs",
+      "_tgt": "game_card_gamecardsmall",
+      "source": "src_components_game_card_rs",
+      "target": "game_card_gamecardsmall",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\components\\hero_carousel.rs",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_src": "src_components_hero_carousel_rs",
+      "_tgt": "hero_carousel_herocarousel",
+      "source": "src_components_hero_carousel_rs",
+      "target": "hero_carousel_herocarousel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\components\\horizontal_scroller.rs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_src": "src_components_horizontal_scroller_rs",
+      "_tgt": "horizontal_scroller_horizontalscroller",
+      "source": "src_components_horizontal_scroller_rs",
+      "target": "horizontal_scroller_horizontalscroller",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\components\\loading_skeleton.rs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_src": "src_components_loading_skeleton_rs",
+      "_tgt": "loading_skeleton_loadingskeleton",
+      "source": "src_components_loading_skeleton_rs",
+      "target": "loading_skeleton_loadingskeleton",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\components\\media_carousel.rs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_src": "src_components_media_carousel_rs",
+      "_tgt": "media_carousel_mediacarousel",
+      "source": "src_components_media_carousel_rs",
+      "target": "media_carousel_mediacarousel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\components\\navbar.rs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_src": "src_components_navbar_rs",
+      "_tgt": "navbar_navbar",
+      "source": "src_components_navbar_rs",
+      "target": "navbar_navbar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\components\\platform_icons.rs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "src_components_platform_icons_rs",
+      "_tgt": "platform_icons_platformicons",
+      "source": "src_components_platform_icons_rs",
+      "target": "platform_icons_platformicons",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\components\\price_display.rs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_src": "src_components_price_display_rs",
+      "_tgt": "price_display_pricedisplay",
+      "source": "src_components_price_display_rs",
+      "target": "price_display_pricedisplay",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\components\\review_score.rs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "src_components_review_score_rs",
+      "_tgt": "review_score_reviewscorebar",
+      "source": "src_components_review_score_rs",
+      "target": "review_score_reviewscorebar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\components\\review_score.rs",
+      "source_location": "L23",
+      "weight": 1.0,
+      "_src": "src_components_review_score_rs",
+      "_tgt": "review_score_reviewlabeldisplay",
+      "source": "src_components_review_score_rs",
+      "target": "review_score_reviewlabeldisplay",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\components\\search_overlay.rs",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_src": "src_components_search_overlay_rs",
+      "_tgt": "search_overlay_searchoverlay",
+      "source": "src_components_search_overlay_rs",
+      "target": "search_overlay_searchoverlay",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\components\\search_overlay.rs",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_src": "search_overlay_searchoverlay",
+      "_tgt": "functions_search_games",
+      "source": "search_overlay_searchoverlay",
+      "target": "functions_search_games"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\components\\section_header.rs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_src": "src_components_section_header_rs",
+      "_tgt": "section_header_sectionheader",
+      "source": "src_components_section_header_rs",
+      "target": "section_header_sectionheader",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\components\\system_requirements.rs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_src": "src_components_system_requirements_rs",
+      "_tgt": "system_requirements_systemrequirementsdisplay",
+      "source": "src_components_system_requirements_rs",
+      "target": "system_requirements_systemrequirementsdisplay",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\components\\wishlist_button.rs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_src": "src_components_wishlist_button_rs",
+      "_tgt": "wishlist_button_wishlistbutton",
+      "source": "src_components_wishlist_button_rs",
+      "target": "wishlist_button_wishlistbutton",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\components\\wishlist_button.rs",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_src": "wishlist_button_wishlistbutton",
+      "_tgt": "functions_toggle_wishlist",
+      "source": "wishlist_button_wishlistbutton",
+      "target": "functions_toggle_wishlist"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\categories.rs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_src": "src_data_categories_rs",
+      "_tgt": "categories_category",
+      "source": "src_data_categories_rs",
+      "target": "categories_category",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\categories.rs",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "src_data_categories_rs",
+      "_tgt": "categories_all_categories",
+      "source": "src_data_categories_rs",
+      "target": "categories_all_categories",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\categories.rs",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_src": "src_data_categories_rs",
+      "_tgt": "categories_games_for_category",
+      "source": "src_data_categories_rs",
+      "target": "categories_games_for_category",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\categories.rs",
+      "source_location": "L57",
+      "weight": 1.0,
+      "_src": "src_data_categories_rs",
+      "_tgt": "categories_has_tag",
+      "source": "src_data_categories_rs",
+      "target": "categories_has_tag",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\pages\\category.rs",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_src": "category_categorypage",
+      "_tgt": "categories_all_categories",
+      "source": "categories_all_categories",
+      "target": "category_categorypage"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\pages\\home.rs",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_src": "home_homepage",
+      "_tgt": "categories_all_categories",
+      "source": "categories_all_categories",
+      "target": "home_homepage"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\categories.rs",
+      "source_location": "L44",
+      "weight": 1.0,
+      "_src": "categories_games_for_category",
+      "_tgt": "categories_has_tag",
+      "source": "categories_games_for_category",
+      "target": "categories_has_tag",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\pages\\category.rs",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_src": "category_categorypage",
+      "_tgt": "categories_games_for_category",
+      "source": "categories_games_for_category",
+      "target": "category_categorypage"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L45",
+      "weight": 1.0,
+      "_src": "functions_get_category_games",
+      "_tgt": "categories_games_for_category",
+      "source": "categories_games_for_category",
+      "target": "functions_get_category_games"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\games.rs",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_src": "src_data_games_rs",
+      "_tgt": "games_img",
+      "source": "src_data_games_rs",
+      "target": "games_img",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\games.rs",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_src": "src_data_games_rs",
+      "_tgt": "games_make_req",
+      "source": "src_data_games_rs",
+      "target": "games_make_req",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\games.rs",
+      "source_location": "L20",
+      "weight": 1.0,
+      "_src": "src_data_games_rs",
+      "_tgt": "games_make_review",
+      "source": "src_data_games_rs",
+      "target": "games_make_review",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\games.rs",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_src": "src_data_games_rs",
+      "_tgt": "games_all_games",
+      "source": "src_data_games_rs",
+      "target": "games_all_games",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\games.rs",
+      "source_location": "L1524",
+      "weight": 1.0,
+      "_src": "src_data_games_rs",
+      "_tgt": "games_get_game_by_slug",
+      "source": "src_data_games_rs",
+      "target": "games_get_game_by_slug",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\games.rs",
+      "source_location": "L1529",
+      "weight": 1.0,
+      "_src": "src_data_games_rs",
+      "_tgt": "games_get_game_by_id",
+      "source": "src_data_games_rs",
+      "target": "games_get_game_by_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\games.rs",
+      "source_location": "L1534",
+      "weight": 1.0,
+      "_src": "src_data_games_rs",
+      "_tgt": "games_get_featured_games",
+      "source": "src_data_games_rs",
+      "target": "games_get_featured_games",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\data\\games.rs",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_src": "games_make_review",
+      "_tgt": "model_reviewlabel_from_score",
+      "source": "games_make_review",
+      "target": "model_reviewlabel_from_score"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\games.rs",
+      "source_location": "L1525",
+      "weight": 1.0,
+      "_src": "games_get_game_by_slug",
+      "_tgt": "games_all_games",
+      "source": "games_all_games",
+      "target": "games_get_game_by_slug",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\games.rs",
+      "source_location": "L1530",
+      "weight": 1.0,
+      "_src": "games_get_game_by_id",
+      "_tgt": "games_all_games",
+      "source": "games_all_games",
+      "target": "games_get_game_by_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\games.rs",
+      "source_location": "L1535",
+      "weight": 1.0,
+      "_src": "games_get_featured_games",
+      "_tgt": "games_all_games",
+      "source": "games_all_games",
+      "target": "games_get_featured_games",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\pages\\category.rs",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_src": "category_categorypage",
+      "_tgt": "games_all_games",
+      "source": "games_all_games",
+      "target": "category_categorypage"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\pages\\home.rs",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_src": "home_homepage",
+      "_tgt": "games_all_games",
+      "source": "games_all_games",
+      "target": "home_homepage"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\pages\\search.rs",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "search_searchpage",
+      "_tgt": "games_all_games",
+      "source": "games_all_games",
+      "target": "search_searchpage"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_src": "functions_get_featured",
+      "_tgt": "games_all_games",
+      "source": "games_all_games",
+      "target": "functions_get_featured"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L30",
+      "weight": 1.0,
+      "_src": "functions_search_games",
+      "_tgt": "games_all_games",
+      "source": "games_all_games",
+      "target": "functions_search_games"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L44",
+      "weight": 1.0,
+      "_src": "functions_get_category_games",
+      "_tgt": "games_all_games",
+      "source": "games_all_games",
+      "target": "functions_get_category_games"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L23",
+      "weight": 1.0,
+      "_src": "functions_get_game_detail",
+      "_tgt": "games_get_game_by_slug",
+      "source": "games_get_game_by_slug",
+      "target": "functions_get_game_detail"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\pages\\home.rs",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_src": "home_homepage",
+      "_tgt": "games_get_featured_games",
+      "source": "games_get_featured_games",
+      "target": "home_homepage"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_src": "src_data_model_rs",
+      "_tgt": "model_platform",
+      "source": "src_data_model_rs",
+      "target": "model_platform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "src_data_model_rs",
+      "_tgt": "model_reviewlabel",
+      "source": "src_data_model_rs",
+      "target": "model_reviewlabel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L65",
+      "weight": 1.0,
+      "_src": "src_data_model_rs",
+      "_tgt": "model_reviewscore",
+      "source": "src_data_model_rs",
+      "target": "model_reviewscore",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L73",
+      "weight": 1.0,
+      "_src": "src_data_model_rs",
+      "_tgt": "model_requirements",
+      "source": "src_data_model_rs",
+      "target": "model_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L82",
+      "weight": 1.0,
+      "_src": "src_data_model_rs",
+      "_tgt": "model_systemrequirements",
+      "source": "src_data_model_rs",
+      "target": "model_systemrequirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L88",
+      "weight": 1.0,
+      "_src": "src_data_model_rs",
+      "_tgt": "model_dlc",
+      "source": "src_data_model_rs",
+      "target": "model_dlc",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L97",
+      "weight": 1.0,
+      "_src": "src_data_model_rs",
+      "_tgt": "model_game",
+      "source": "src_data_model_rs",
+      "target": "model_game",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L149",
+      "weight": 1.0,
+      "_src": "src_data_model_rs",
+      "_tgt": "model_gamesummary",
+      "source": "src_data_model_rs",
+      "target": "model_gamesummary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L164",
+      "weight": 1.0,
+      "_src": "src_data_model_rs",
+      "_tgt": "model_cartitem",
+      "source": "src_data_model_rs",
+      "target": "model_cartitem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L170",
+      "weight": 1.0,
+      "_src": "src_data_model_rs",
+      "_tgt": "model_wishlistitem",
+      "source": "src_data_model_rs",
+      "target": "model_wishlistitem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L176",
+      "weight": 1.0,
+      "_src": "src_data_model_rs",
+      "_tgt": "model_sortby",
+      "source": "src_data_model_rs",
+      "target": "model_sortby",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L24",
+      "weight": 1.0,
+      "_src": "model_reviewlabel",
+      "_tgt": "model_reviewlabel_from_score",
+      "source": "model_reviewlabel",
+      "target": "model_reviewlabel_from_score",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L39",
+      "weight": 1.0,
+      "_src": "model_reviewlabel",
+      "_tgt": "model_reviewlabel_as_str",
+      "source": "model_reviewlabel",
+      "target": "model_reviewlabel_as_str",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L53",
+      "weight": 1.0,
+      "_src": "model_reviewlabel",
+      "_tgt": "model_reviewlabel_color_class",
+      "source": "model_reviewlabel",
+      "target": "model_reviewlabel_color_class",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\pages\\category.rs",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_src": "category_categorypage",
+      "_tgt": "model_reviewlabel_as_str",
+      "source": "model_reviewlabel_as_str",
+      "target": "category_categorypage"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L124",
+      "weight": 1.0,
+      "_src": "model_game",
+      "_tgt": "model_game_sale_price",
+      "source": "model_game",
+      "target": "model_game_sale_price",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L131",
+      "weight": 1.0,
+      "_src": "model_game",
+      "_tgt": "model_game_display_price",
+      "source": "model_game",
+      "target": "model_game_display_price",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L139",
+      "weight": 1.0,
+      "_src": "model_game",
+      "_tgt": "model_game_original_price_display",
+      "source": "model_game",
+      "target": "model_game_original_price_display",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\pages\\search.rs",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_src": "search_searchpage",
+      "_tgt": "model_game_sale_price",
+      "source": "model_game_sale_price",
+      "target": "search_searchpage"
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L53",
+      "weight": 1.0,
+      "_src": "functions_get_category_games",
+      "_tgt": "model_game_sale_price",
+      "source": "model_game_sale_price",
+      "target": "functions_get_category_games"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\data\\model.rs",
+      "source_location": "L186",
+      "weight": 1.0,
+      "_src": "model_gamesummary",
+      "_tgt": "model_gamesummary_from",
+      "source": "model_gamesummary",
+      "target": "model_gamesummary_from",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\pages\\category.rs",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_src": "src_pages_category_rs",
+      "_tgt": "category_categorypage",
+      "source": "src_pages_category_rs",
+      "target": "category_categorypage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\pages\\game_detail.rs",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_src": "src_pages_game_detail_rs",
+      "_tgt": "game_detail_gamedetailpage",
+      "source": "src_pages_game_detail_rs",
+      "target": "game_detail_gamedetailpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\pages\\game_detail.rs",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_src": "game_detail_gamedetailpage",
+      "_tgt": "functions_get_game_detail",
+      "source": "game_detail_gamedetailpage",
+      "target": "functions_get_game_detail"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\pages\\home.rs",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "src_pages_home_rs",
+      "_tgt": "home_homepage",
+      "source": "src_pages_home_rs",
+      "target": "home_homepage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\pages\\search.rs",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_src": "src_pages_search_rs",
+      "_tgt": "search_searchpage",
+      "source": "src_pages_search_rs",
+      "target": "search_searchpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\pages\\wishlist.rs",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_src": "src_pages_wishlist_rs",
+      "_tgt": "wishlist_wishlistpage",
+      "source": "src_pages_wishlist_rs",
+      "target": "wishlist_wishlistpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "A:\\web-rust\\src\\pages\\wishlist.rs",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_src": "wishlist_wishlistpage",
+      "_tgt": "functions_get_wishlist",
+      "source": "wishlist_wishlistpage",
+      "target": "functions_get_wishlist"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "src_server_functions_rs",
+      "_tgt": "functions_get_featured",
+      "source": "src_server_functions_rs",
+      "target": "functions_get_featured",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L22",
+      "weight": 1.0,
+      "_src": "src_server_functions_rs",
+      "_tgt": "functions_get_game_detail",
+      "source": "src_server_functions_rs",
+      "target": "functions_get_game_detail",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_src": "src_server_functions_rs",
+      "_tgt": "functions_search_games",
+      "source": "src_server_functions_rs",
+      "target": "functions_search_games",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L43",
+      "weight": 1.0,
+      "_src": "src_server_functions_rs",
+      "_tgt": "functions_get_category_games",
+      "source": "src_server_functions_rs",
+      "target": "functions_get_category_games",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L72",
+      "weight": 1.0,
+      "_src": "src_server_functions_rs",
+      "_tgt": "functions_add_to_cart",
+      "source": "src_server_functions_rs",
+      "target": "functions_add_to_cart",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L85",
+      "weight": 1.0,
+      "_src": "src_server_functions_rs",
+      "_tgt": "functions_remove_from_cart",
+      "source": "src_server_functions_rs",
+      "target": "functions_remove_from_cart",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L99",
+      "weight": 1.0,
+      "_src": "src_server_functions_rs",
+      "_tgt": "functions_get_cart",
+      "source": "src_server_functions_rs",
+      "target": "functions_get_cart",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L108",
+      "weight": 1.0,
+      "_src": "src_server_functions_rs",
+      "_tgt": "functions_toggle_wishlist",
+      "source": "src_server_functions_rs",
+      "target": "functions_toggle_wishlist",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\server\\functions.rs",
+      "source_location": "L127",
+      "weight": 1.0,
+      "_src": "src_server_functions_rs",
+      "_tgt": "functions_get_wishlist",
+      "source": "src_server_functions_rs",
+      "target": "functions_get_wishlist",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "A:\\web-rust\\src\\server\\state.rs",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_src": "src_server_state_rs",
+      "_tgt": "state_appstate",
+      "source": "src_server_state_rs",
+      "target": "state_appstate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/superpowers/plans/2026-05-02-steam-store.md",
+      "weight": 1.0,
+      "_src": "plan_implementation",
+      "_tgt": "spec_leptos_ssr",
+      "source": "spec_leptos_ssr",
+      "target": "plan_implementation"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "weight": 1.0,
+      "_src": "spec_leptos_ssr",
+      "_tgt": "spec_axum_backend",
+      "source": "spec_leptos_ssr",
+      "target": "spec_axum_backend"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "weight": 1.0,
+      "_src": "spec_leptos_ssr",
+      "_tgt": "spec_cargo_leptos",
+      "source": "spec_leptos_ssr",
+      "target": "spec_cargo_leptos"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "weight": 1.0,
+      "_src": "spec_component_lib",
+      "_tgt": "spec_leptos_ssr",
+      "source": "spec_leptos_ssr",
+      "target": "spec_component_lib"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/superpowers/plans/2026-05-02-steam-store.md",
+      "weight": 1.0,
+      "_src": "plan_implementation",
+      "_tgt": "spec_axum_backend",
+      "source": "spec_axum_backend",
+      "target": "plan_implementation"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "weight": 1.0,
+      "_src": "spec_axum_backend",
+      "_tgt": "spec_tower_http",
+      "source": "spec_axum_backend",
+      "target": "spec_tower_http"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "weight": 1.0,
+      "_src": "spec_game_data_model",
+      "_tgt": "spec_review_system",
+      "source": "spec_game_data_model",
+      "target": "spec_review_system"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/superpowers/plans/2026-05-02-steam-store.md",
+      "weight": 1.0,
+      "_src": "plan_task2",
+      "_tgt": "spec_game_data_model",
+      "source": "spec_game_data_model",
+      "target": "plan_task2"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "weight": 1.0,
+      "_src": "spec_color_palette",
+      "_tgt": "spec_glassmorphism",
+      "source": "spec_color_palette",
+      "target": "spec_glassmorphism"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "weight": 1.0,
+      "_src": "spec_color_palette",
+      "_tgt": "spec_neon_glow",
+      "source": "spec_color_palette",
+      "target": "spec_neon_glow"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "weight": 1.0,
+      "_src": "spec_css_animations",
+      "_tgt": "spec_glassmorphism",
+      "source": "spec_glassmorphism",
+      "target": "spec_css_animations"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "weight": 1.0,
+      "_src": "spec_homepage",
+      "_tgt": "spec_hero_carousel",
+      "source": "spec_homepage",
+      "target": "spec_hero_carousel"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "weight": 1.0,
+      "_src": "spec_game_detail",
+      "_tgt": "spec_media_carousel",
+      "source": "spec_game_detail",
+      "target": "spec_media_carousel"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "weight": 1.0,
+      "_src": "spec_server_fns",
+      "_tgt": "spec_in_memory_store",
+      "source": "spec_server_fns",
+      "target": "spec_in_memory_store"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "weight": 1.0,
+      "_src": "spec_server_fns",
+      "_tgt": "spec_session_state",
+      "source": "spec_server_fns",
+      "target": "spec_session_state"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/superpowers/plans/2026-05-02-steam-store.md",
+      "weight": 1.0,
+      "_src": "plan_task3",
+      "_tgt": "spec_server_fns",
+      "source": "spec_server_fns",
+      "target": "plan_task3"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/superpowers/plans/2026-05-02-steam-store.md",
+      "weight": 1.0,
+      "_src": "plan_task4",
+      "_tgt": "spec_component_lib",
+      "source": "spec_component_lib",
+      "target": "plan_task4"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/superpowers/plans/2026-05-02-steam-store.md",
+      "weight": 1.0,
+      "_src": "plan_task5",
+      "_tgt": "spec_css_animations",
+      "source": "spec_css_animations",
+      "target": "plan_task5"
+    },
+    {
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md",
+      "weight": 1.0,
+      "_src": "spec_hero_carousel",
+      "_tgt": "spec_media_carousel",
+      "source": "spec_hero_carousel",
+      "target": "spec_media_carousel"
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "ssr_islands_arch",
+      "label": "SSR + Islands Rendering Architecture",
+      "nodes": [
+        "spec_leptos_ssr",
+        "spec_axum_backend",
+        "spec_cargo_leptos",
+        "spec_component_lib"
+      ],
+      "relation": "implement",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md"
+    },
+    {
+      "id": "awwwards_visual",
+      "label": "Awwwards Visual Design System",
+      "nodes": [
+        "spec_color_palette",
+        "spec_glassmorphism",
+        "spec_neon_glow",
+        "spec_gradient_mesh"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md"
+    },
+    {
+      "id": "game_data_eco",
+      "label": "Game Data and State Ecosystem",
+      "nodes": [
+        "spec_game_data_model",
+        "spec_in_memory_store",
+        "spec_session_state",
+        "spec_server_fns"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "docs/superpowers/specs/2026-05-02-steam-store-design.md"
+    }
+  ]
+}

@@ -1,0 +1,1806 @@
+{
+  "nodes": [
+    {
+      "id": "c1beefd111712d38",
+      "type": "group",
+      "x": 0,
+      "y": 0,
+      "width": 450,
+      "height": 350,
+      "label": "Cart System",
+      "color": "1"
+    },
+    {
+      "id": "80561d9561e88e75",
+      "type": "text",
+      "x": 20,
+      "y": 40,
+      "width": 250,
+      "height": 60,
+      "text": "**cart_drawer.rs**\n`A:\\web-rust\\src\\components\\cart_drawer.rs`",
+      "color": "1"
+    },
+    {
+      "id": "9515e3000cb114d6",
+      "type": "text",
+      "x": 240,
+      "y": 40,
+      "width": 250,
+      "height": 60,
+      "text": "**CartDrawer()**\n`A:\\web-rust\\src\\components\\cart_drawer.rs`",
+      "color": "1"
+    },
+    {
+      "id": "eb0fb89a2e10223c",
+      "type": "text",
+      "x": 20,
+      "y": 110,
+      "width": 250,
+      "height": 60,
+      "text": "**search_overlay.rs**\n`A:\\web-rust\\src\\components\\search_overlay.rs`",
+      "color": "1"
+    },
+    {
+      "id": "1a30eff59f91d55d",
+      "type": "text",
+      "x": 240,
+      "y": 110,
+      "width": 250,
+      "height": 60,
+      "text": "**SearchOverlay()**\n`A:\\web-rust\\src\\components\\search_overlay.rs`",
+      "color": "1"
+    },
+    {
+      "id": "d2f902a77c5b56fa",
+      "type": "text",
+      "x": 20,
+      "y": 180,
+      "width": 250,
+      "height": 60,
+      "text": "**wishlist_button.rs**\n`A:\\web-rust\\src\\components\\wishlist_button.rs`",
+      "color": "1"
+    },
+    {
+      "id": "7d544ab98c1ca2aa",
+      "type": "text",
+      "x": 240,
+      "y": 180,
+      "width": 250,
+      "height": 60,
+      "text": "**WishlistButton()**\n`A:\\web-rust\\src\\components\\wishlist_button.rs`",
+      "color": "1"
+    },
+    {
+      "id": "aef0feb0029ed4b0",
+      "type": "group",
+      "x": 600,
+      "y": 0,
+      "width": 450,
+      "height": 350,
+      "label": "Game Detail Page",
+      "color": "2"
+    },
+    {
+      "id": "1d5b532af5ee0295",
+      "type": "text",
+      "x": 620,
+      "y": 40,
+      "width": 250,
+      "height": 60,
+      "text": "**games.rs**\n`A:\\web-rust\\src\\data\\games.rs`",
+      "color": "2"
+    },
+    {
+      "id": "a303026ad31948b4",
+      "type": "text",
+      "x": 840,
+      "y": 40,
+      "width": 250,
+      "height": 60,
+      "text": "**img()**\n`A:\\web-rust\\src\\data\\games.rs`",
+      "color": "2"
+    },
+    {
+      "id": "ddba515059d3a75c",
+      "type": "text",
+      "x": 620,
+      "y": 110,
+      "width": 250,
+      "height": 60,
+      "text": "**make_req()**\n`A:\\web-rust\\src\\data\\games.rs`",
+      "color": "2"
+    },
+    {
+      "id": "edf6ebeafc29b21b",
+      "type": "text",
+      "x": 840,
+      "y": 110,
+      "width": 250,
+      "height": 60,
+      "text": "**all_games()**\n`A:\\web-rust\\src\\data\\games.rs`",
+      "color": "2"
+    },
+    {
+      "id": "52e95b0463915bc3",
+      "type": "text",
+      "x": 620,
+      "y": 180,
+      "width": 250,
+      "height": 60,
+      "text": "**get_game_by_slug()**\n`A:\\web-rust\\src\\data\\games.rs`",
+      "color": "2"
+    },
+    {
+      "id": "63e2532fca0fccb7",
+      "type": "text",
+      "x": 840,
+      "y": 180,
+      "width": 250,
+      "height": 60,
+      "text": "**get_game_by_id()**\n`A:\\web-rust\\src\\data\\games.rs`",
+      "color": "2"
+    },
+    {
+      "id": "d571e6e6191ba40d",
+      "type": "group",
+      "x": 1200,
+      "y": 0,
+      "width": 450,
+      "height": 350,
+      "label": "Category Pages",
+      "color": "3"
+    },
+    {
+      "id": "8d69ecc5bfb47ef0",
+      "type": "text",
+      "x": 1220,
+      "y": 40,
+      "width": 250,
+      "height": 60,
+      "text": "**categories.rs**\n`A:\\web-rust\\src\\data\\categories.rs`",
+      "color": "3"
+    },
+    {
+      "id": "a6fefc81c6d56371",
+      "type": "text",
+      "x": 1440,
+      "y": 40,
+      "width": 250,
+      "height": 60,
+      "text": "**Category**\n`A:\\web-rust\\src\\data\\categories.rs`",
+      "color": "3"
+    },
+    {
+      "id": "1096db0efdd46134",
+      "type": "text",
+      "x": 1220,
+      "y": 110,
+      "width": 250,
+      "height": 60,
+      "text": "**all_categories()**\n`A:\\web-rust\\src\\data\\categories.rs`",
+      "color": "3"
+    },
+    {
+      "id": "00ebd31812319e0c",
+      "type": "text",
+      "x": 1440,
+      "y": 110,
+      "width": 250,
+      "height": 60,
+      "text": "**games_for_category()**\n`A:\\web-rust\\src\\data\\categories.rs`",
+      "color": "3"
+    },
+    {
+      "id": "8953fb6926e78842",
+      "type": "text",
+      "x": 1220,
+      "y": 180,
+      "width": 250,
+      "height": 60,
+      "text": "**has_tag()**\n`A:\\web-rust\\src\\data\\categories.rs`",
+      "color": "3"
+    },
+    {
+      "id": "36b6605b13827272",
+      "type": "text",
+      "x": 1440,
+      "y": 180,
+      "width": 250,
+      "height": 60,
+      "text": "**make_review()**\n`A:\\web-rust\\src\\data\\games.rs`",
+      "color": "3"
+    },
+    {
+      "id": "3a8d58151780c844",
+      "type": "group",
+      "x": 1800,
+      "y": 0,
+      "width": 450,
+      "height": 350,
+      "label": "Filter Sidebar",
+      "color": "4"
+    },
+    {
+      "id": "e9ee59490cf0c9fc",
+      "type": "text",
+      "x": 1820,
+      "y": 40,
+      "width": 250,
+      "height": 60,
+      "text": "**filter_sidebar.rs**\n`A:\\web-rust\\src\\components\\filter_sidebar.rs`",
+      "color": "4"
+    },
+    {
+      "id": "66a1d11c90364026",
+      "type": "text",
+      "x": 2040,
+      "y": 40,
+      "width": 250,
+      "height": 60,
+      "text": "**FilterState**\n`A:\\web-rust\\src\\components\\filter_sidebar.rs`",
+      "color": "4"
+    },
+    {
+      "id": "a532027153cef207",
+      "type": "text",
+      "x": 1820,
+      "y": 110,
+      "width": 250,
+      "height": 60,
+      "text": "**.default()**\n`A:\\web-rust\\src\\components\\filter_sidebar.rs`",
+      "color": "4"
+    },
+    {
+      "id": "41edf17399d7cd0b",
+      "type": "text",
+      "x": 2040,
+      "y": 110,
+      "width": 250,
+      "height": 60,
+      "text": "**FilterSidebar()**\n`A:\\web-rust\\src\\components\\filter_sidebar.rs`",
+      "color": "4"
+    },
+    {
+      "id": "3296c754e3a91795",
+      "type": "text",
+      "x": 1820,
+      "y": 180,
+      "width": 250,
+      "height": 60,
+      "text": "**Game**\n`A:\\web-rust\\src\\data\\model.rs`",
+      "color": "4"
+    },
+    {
+      "id": "d3fb8042c03e8eb5",
+      "type": "text",
+      "x": 2040,
+      "y": 180,
+      "width": 250,
+      "height": 60,
+      "text": "**.sale_price()**\n`A:\\web-rust\\src\\data\\model.rs`",
+      "color": "4"
+    },
+    {
+      "id": "87abca4c36f22c85",
+      "type": "group",
+      "x": 2400,
+      "y": 0,
+      "width": 450,
+      "height": 350,
+      "label": "Data Model Types",
+      "color": "5"
+    },
+    {
+      "id": "41678557d6d6d3c9",
+      "type": "text",
+      "x": 2420,
+      "y": 40,
+      "width": 250,
+      "height": 60,
+      "text": "**model.rs**\n`A:\\web-rust\\src\\data\\model.rs`",
+      "color": "5"
+    },
+    {
+      "id": "b51edd673a7711d2",
+      "type": "text",
+      "x": 2640,
+      "y": 40,
+      "width": 250,
+      "height": 60,
+      "text": "**Platform**\n`A:\\web-rust\\src\\data\\model.rs`",
+      "color": "5"
+    },
+    {
+      "id": "5c608313ffd35f91",
+      "type": "text",
+      "x": 2420,
+      "y": 110,
+      "width": 250,
+      "height": 60,
+      "text": "**ReviewScore**\n`A:\\web-rust\\src\\data\\model.rs`",
+      "color": "5"
+    },
+    {
+      "id": "684121c0aae5bd34",
+      "type": "text",
+      "x": 2640,
+      "y": 110,
+      "width": 250,
+      "height": 60,
+      "text": "**Requirements**\n`A:\\web-rust\\src\\data\\model.rs`",
+      "color": "5"
+    },
+    {
+      "id": "ea1d5cfdcbacdd89",
+      "type": "text",
+      "x": 2420,
+      "y": 180,
+      "width": 250,
+      "height": 60,
+      "text": "**SystemRequirements**\n`A:\\web-rust\\src\\data\\model.rs`",
+      "color": "5"
+    },
+    {
+      "id": "7ff85570b56d8618",
+      "type": "text",
+      "x": 2640,
+      "y": 180,
+      "width": 250,
+      "height": 60,
+      "text": "**Dlc**\n`A:\\web-rust\\src\\data\\model.rs`",
+      "color": "5"
+    },
+    {
+      "id": "89caf064b2edeea7",
+      "type": "group",
+      "x": 0,
+      "y": 500,
+      "width": 450,
+      "height": 350,
+      "label": "Implementation Plan",
+      "color": "6"
+    },
+    {
+      "id": "6518f738a41a91eb",
+      "type": "text",
+      "x": 20,
+      "y": 540,
+      "width": 250,
+      "height": 60,
+      "text": "**Leptos SSR + Islands Architecture**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "6"
+    },
+    {
+      "id": "74b1595d71e75482",
+      "type": "text",
+      "x": 240,
+      "y": 540,
+      "width": 250,
+      "height": 60,
+      "text": "**Axum Backend**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "6"
+    },
+    {
+      "id": "c32394aa2bdabcca",
+      "type": "text",
+      "x": 20,
+      "y": 610,
+      "width": 250,
+      "height": 60,
+      "text": "**cargo-leptos Build Tool**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "6"
+    },
+    {
+      "id": "210faec8a9446101",
+      "type": "text",
+      "x": 240,
+      "y": 610,
+      "width": 250,
+      "height": 60,
+      "text": "**Component Library**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "6"
+    },
+    {
+      "id": "48590c2deeb04286",
+      "type": "text",
+      "x": 20,
+      "y": 680,
+      "width": 250,
+      "height": 60,
+      "text": "**tower-http Middleware**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "6"
+    },
+    {
+      "id": "a813e72bb5e393b7",
+      "type": "text",
+      "x": 240,
+      "y": 680,
+      "width": 250,
+      "height": 60,
+      "text": "**Implementation Plan**\n`docs/superpowers/plans/2026-05-02-steam-store.md`",
+      "color": "6"
+    },
+    {
+      "id": "212f04dcda2d5357",
+      "type": "group",
+      "x": 600,
+      "y": 500,
+      "width": 450,
+      "height": 350,
+      "label": "App Entry Points",
+      "color": "1"
+    },
+    {
+      "id": "c7121691d667ad6c",
+      "type": "text",
+      "x": 620,
+      "y": 540,
+      "width": 250,
+      "height": 60,
+      "text": "**app.rs**\n`A:\\web-rust\\src\\app.rs`",
+      "color": "1"
+    },
+    {
+      "id": "17d12cba991e2125",
+      "type": "text",
+      "x": 840,
+      "y": 540,
+      "width": 250,
+      "height": 60,
+      "text": "**App()**\n`A:\\web-rust\\src\\app.rs`",
+      "color": "1"
+    },
+    {
+      "id": "9bc00925ebba1c45",
+      "type": "text",
+      "x": 620,
+      "y": 610,
+      "width": 250,
+      "height": 60,
+      "text": "**shell()**\n`A:\\web-rust\\src\\app.rs`",
+      "color": "1"
+    },
+    {
+      "id": "28253a4a0fc228a5",
+      "type": "text",
+      "x": 840,
+      "y": 610,
+      "width": 250,
+      "height": 60,
+      "text": "**main.rs**\n`A:\\web-rust\\src\\main.rs`",
+      "color": "1"
+    },
+    {
+      "id": "bad7cbf75b48ba24",
+      "type": "text",
+      "x": 620,
+      "y": 680,
+      "width": 250,
+      "height": 60,
+      "text": "**main()**\n`A:\\web-rust\\src\\main.rs`",
+      "color": "1"
+    },
+    {
+      "id": "32189077aa4e4c4a",
+      "type": "group",
+      "x": 1200,
+      "y": 500,
+      "width": 450,
+      "height": 350,
+      "label": "Design System + Animations",
+      "color": "2"
+    },
+    {
+      "id": "c2ae182fc89dbcfd",
+      "type": "text",
+      "x": 1220,
+      "y": 540,
+      "width": 250,
+      "height": 60,
+      "text": "**Visual Design System - Color Palette**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "2"
+    },
+    {
+      "id": "ed5d2d6ff06a0c94",
+      "type": "text",
+      "x": 1440,
+      "y": 540,
+      "width": 250,
+      "height": 60,
+      "text": "**Glassmorphism**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "2"
+    },
+    {
+      "id": "8cc64c9e00568eb7",
+      "type": "text",
+      "x": 1220,
+      "y": 610,
+      "width": 250,
+      "height": 60,
+      "text": "**Neon Glow Effects**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "2"
+    },
+    {
+      "id": "3429926f9a3a0ff7",
+      "type": "text",
+      "x": 1440,
+      "y": 610,
+      "width": 250,
+      "height": 60,
+      "text": "**CSS-Driven Animations**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "2"
+    },
+    {
+      "id": "6f95e5c25c0ac26c",
+      "type": "text",
+      "x": 1220,
+      "y": 680,
+      "width": 250,
+      "height": 60,
+      "text": "**Task 5: Game Cards + Animations**\n`docs/superpowers/plans/2026-05-02-steam-store.md`",
+      "color": "2"
+    },
+    {
+      "id": "b87742815a0b49fa",
+      "type": "group",
+      "x": 1800,
+      "y": 500,
+      "width": 450,
+      "height": 350,
+      "label": "Game Cards",
+      "color": "3"
+    },
+    {
+      "id": "3ad97c1552818db0",
+      "type": "text",
+      "x": 1820,
+      "y": 540,
+      "width": 250,
+      "height": 60,
+      "text": "**game_card.rs**\n`A:\\web-rust\\src\\components\\game_card.rs`",
+      "color": "3"
+    },
+    {
+      "id": "1f5a342898641bf9",
+      "type": "text",
+      "x": 2040,
+      "y": 540,
+      "width": 250,
+      "height": 60,
+      "text": "**GameCardLarge()**\n`A:\\web-rust\\src\\components\\game_card.rs`",
+      "color": "3"
+    },
+    {
+      "id": "97b3e05d48d90c7a",
+      "type": "text",
+      "x": 1820,
+      "y": 610,
+      "width": 250,
+      "height": 60,
+      "text": "**GameCardMedium()**\n`A:\\web-rust\\src\\components\\game_card.rs`",
+      "color": "3"
+    },
+    {
+      "id": "4240388c426ca910",
+      "type": "text",
+      "x": 2040,
+      "y": 610,
+      "width": 250,
+      "height": 60,
+      "text": "**GameCardSmall()**\n`A:\\web-rust\\src\\components\\game_card.rs`",
+      "color": "3"
+    },
+    {
+      "id": "b8e8b377aa889512",
+      "type": "group",
+      "x": 2400,
+      "y": 500,
+      "width": 450,
+      "height": 350,
+      "label": "Server Functions",
+      "color": "4"
+    },
+    {
+      "id": "044f3188184448ac",
+      "type": "text",
+      "x": 2420,
+      "y": 540,
+      "width": 250,
+      "height": 60,
+      "text": "**Server Functions**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "4"
+    },
+    {
+      "id": "2d05f8498cc3ccac",
+      "type": "text",
+      "x": 2640,
+      "y": 540,
+      "width": 250,
+      "height": 60,
+      "text": "**In-Memory Data Store**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "4"
+    },
+    {
+      "id": "55068d3f04ee219c",
+      "type": "text",
+      "x": 2420,
+      "y": 610,
+      "width": 250,
+      "height": 60,
+      "text": "**Session-Based Cart + Wishlist State**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "4"
+    },
+    {
+      "id": "b137bdf3df726ef5",
+      "type": "text",
+      "x": 2640,
+      "y": 610,
+      "width": 250,
+      "height": 60,
+      "text": "**Task 3: Server Functions**\n`docs/superpowers/plans/2026-05-02-steam-store.md`",
+      "color": "4"
+    },
+    {
+      "id": "aa0ead0c5b48aa15",
+      "type": "group",
+      "x": 0,
+      "y": 1000,
+      "width": 450,
+      "height": 350,
+      "label": "Carousel Components",
+      "color": "5"
+    },
+    {
+      "id": "cf5775adf1bf6311",
+      "type": "text",
+      "x": 20,
+      "y": 1040,
+      "width": 250,
+      "height": 60,
+      "text": "**Homepage**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "5"
+    },
+    {
+      "id": "f49e1e6742887821",
+      "type": "text",
+      "x": 240,
+      "y": 1040,
+      "width": 250,
+      "height": 60,
+      "text": "**Game Detail Page**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "5"
+    },
+    {
+      "id": "71d912c0221d9e04",
+      "type": "text",
+      "x": 20,
+      "y": 1110,
+      "width": 250,
+      "height": 60,
+      "text": "**Hero Carousel**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "5"
+    },
+    {
+      "id": "21b4c6ef59194a73",
+      "type": "text",
+      "x": 240,
+      "y": 1110,
+      "width": 250,
+      "height": 60,
+      "text": "**Media Carousel**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "5"
+    },
+    {
+      "id": "903d45fdd8f760f7",
+      "type": "group",
+      "x": 600,
+      "y": 1000,
+      "width": 450,
+      "height": 350,
+      "label": "Review Score Components",
+      "color": "6"
+    },
+    {
+      "id": "a2fd0faa66c403f2",
+      "type": "text",
+      "x": 620,
+      "y": 1040,
+      "width": 250,
+      "height": 60,
+      "text": "**review_score.rs**\n`A:\\web-rust\\src\\components\\review_score.rs`",
+      "color": "6"
+    },
+    {
+      "id": "07e599180b04e2f4",
+      "type": "text",
+      "x": 840,
+      "y": 1040,
+      "width": 250,
+      "height": 60,
+      "text": "**ReviewScoreBar()**\n`A:\\web-rust\\src\\components\\review_score.rs`",
+      "color": "6"
+    },
+    {
+      "id": "de21e362e7e303b1",
+      "type": "text",
+      "x": 620,
+      "y": 1110,
+      "width": 250,
+      "height": 60,
+      "text": "**ReviewLabelDisplay()**\n`A:\\web-rust\\src\\components\\review_score.rs`",
+      "color": "6"
+    },
+    {
+      "id": "b8b165b43330fcfa",
+      "type": "group",
+      "x": 1200,
+      "y": 1000,
+      "width": 450,
+      "height": 350,
+      "label": "Game Data + Models",
+      "color": "1"
+    },
+    {
+      "id": "0052cfd7760dfb33",
+      "type": "text",
+      "x": 1220,
+      "y": 1040,
+      "width": 250,
+      "height": 60,
+      "text": "**Game Data Model**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "1"
+    },
+    {
+      "id": "08f0849f5238038d",
+      "type": "text",
+      "x": 1440,
+      "y": 1040,
+      "width": 250,
+      "height": 60,
+      "text": "**Review Score System**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "1"
+    },
+    {
+      "id": "7606694d72cfd7ea",
+      "type": "text",
+      "x": 1220,
+      "y": 1110,
+      "width": 250,
+      "height": 60,
+      "text": "**Task 2: Game Data**\n`docs/superpowers/plans/2026-05-02-steam-store.md`",
+      "color": "1"
+    },
+    {
+      "id": "c58bd17b07f1393d",
+      "type": "group",
+      "x": 1800,
+      "y": 1000,
+      "width": 450,
+      "height": 350,
+      "label": "WASM Hydration",
+      "color": "2"
+    },
+    {
+      "id": "c980389bb9b5c348",
+      "type": "text",
+      "x": 1820,
+      "y": 1040,
+      "width": 250,
+      "height": 60,
+      "text": "**lib.rs**\n`A:\\web-rust\\src\\lib.rs`",
+      "color": "2"
+    },
+    {
+      "id": "aba4404b108026a7",
+      "type": "text",
+      "x": 2040,
+      "y": 1040,
+      "width": 250,
+      "height": 60,
+      "text": "**hydrate()**\n`A:\\web-rust\\src\\lib.rs`",
+      "color": "2"
+    },
+    {
+      "id": "6360b73cdfdfd3c5",
+      "type": "group",
+      "x": 2400,
+      "y": 1000,
+      "width": 450,
+      "height": 350,
+      "label": "Footer + Static Components",
+      "color": "3"
+    },
+    {
+      "id": "18b99e9711cfa60c",
+      "type": "text",
+      "x": 2420,
+      "y": 1040,
+      "width": 250,
+      "height": 60,
+      "text": "**footer.rs**\n`A:\\web-rust\\src\\components\\footer.rs`",
+      "color": "3"
+    },
+    {
+      "id": "e3554d72db8d281e",
+      "type": "text",
+      "x": 2640,
+      "y": 1040,
+      "width": 250,
+      "height": 60,
+      "text": "**Footer()**\n`A:\\web-rust\\src\\components\\footer.rs`",
+      "color": "3"
+    },
+    {
+      "id": "82992891a8dbb9b0",
+      "type": "group",
+      "x": 0,
+      "y": 1500,
+      "width": 450,
+      "height": 350,
+      "label": "Search System",
+      "color": "4"
+    },
+    {
+      "id": "c45279ef3253cf81",
+      "type": "text",
+      "x": 20,
+      "y": 1540,
+      "width": 250,
+      "height": 60,
+      "text": "**hero_carousel.rs**\n`A:\\web-rust\\src\\components\\hero_carousel.rs`",
+      "color": "4"
+    },
+    {
+      "id": "580767f304afd4dd",
+      "type": "text",
+      "x": 240,
+      "y": 1540,
+      "width": 250,
+      "height": 60,
+      "text": "**HeroCarousel()**\n`A:\\web-rust\\src\\components\\hero_carousel.rs`",
+      "color": "4"
+    },
+    {
+      "id": "960f3246568671c2",
+      "type": "group",
+      "x": 600,
+      "y": 1500,
+      "width": 450,
+      "height": 350,
+      "label": "Wishlist System",
+      "color": "5"
+    },
+    {
+      "id": "8db7474cef504f42",
+      "type": "text",
+      "x": 620,
+      "y": 1540,
+      "width": 250,
+      "height": 60,
+      "text": "**horizontal_scroller.rs**\n`A:\\web-rust\\src\\components\\horizontal_scroller.rs`",
+      "color": "5"
+    },
+    {
+      "id": "cfed9ef43e15049d",
+      "type": "text",
+      "x": 840,
+      "y": 1540,
+      "width": 250,
+      "height": 60,
+      "text": "**HorizontalScroller()**\n`A:\\web-rust\\src\\components\\horizontal_scroller.rs`",
+      "color": "5"
+    },
+    {
+      "id": "565f77a87fa15aac",
+      "type": "group",
+      "x": 1200,
+      "y": 1500,
+      "width": 450,
+      "height": 350,
+      "label": "Build Configuration",
+      "color": "6"
+    },
+    {
+      "id": "d67b131fdbb7ffc0",
+      "type": "text",
+      "x": 1220,
+      "y": 1540,
+      "width": 250,
+      "height": 60,
+      "text": "**loading_skeleton.rs**\n`A:\\web-rust\\src\\components\\loading_skeleton.rs`",
+      "color": "6"
+    },
+    {
+      "id": "28597db7f57bdcec",
+      "type": "text",
+      "x": 1440,
+      "y": 1540,
+      "width": 250,
+      "height": 60,
+      "text": "**LoadingSkeleton()**\n`A:\\web-rust\\src\\components\\loading_skeleton.rs`",
+      "color": "6"
+    },
+    {
+      "id": "2e6a96f81da3a707",
+      "type": "group",
+      "x": 1800,
+      "y": 1500,
+      "width": 450,
+      "height": 350,
+      "label": "SSR Architecture",
+      "color": "1"
+    },
+    {
+      "id": "9b26cf9e9ec78d22",
+      "type": "text",
+      "x": 1820,
+      "y": 1540,
+      "width": 250,
+      "height": 60,
+      "text": "**media_carousel.rs**\n`A:\\web-rust\\src\\components\\media_carousel.rs`",
+      "color": "1"
+    },
+    {
+      "id": "d59a63cddcdfc823",
+      "type": "text",
+      "x": 2040,
+      "y": 1540,
+      "width": 250,
+      "height": 60,
+      "text": "**MediaCarousel()**\n`A:\\web-rust\\src\\components\\media_carousel.rs`",
+      "color": "1"
+    },
+    {
+      "id": "3424e9f524164d20",
+      "type": "group",
+      "x": 2400,
+      "y": 1500,
+      "width": 450,
+      "height": 350,
+      "label": "Visual Design Spec",
+      "color": "2"
+    },
+    {
+      "id": "28802ee870d8f598",
+      "type": "text",
+      "x": 2420,
+      "y": 1540,
+      "width": 250,
+      "height": 60,
+      "text": "**navbar.rs**\n`A:\\web-rust\\src\\components\\navbar.rs`",
+      "color": "2"
+    },
+    {
+      "id": "f578fee300d98e27",
+      "type": "text",
+      "x": 2640,
+      "y": 1540,
+      "width": 250,
+      "height": 60,
+      "text": "**NavBar()**\n`A:\\web-rust\\src\\components\\navbar.rs`",
+      "color": "2"
+    },
+    {
+      "id": "beafe36432e8eacf",
+      "type": "group",
+      "x": 0,
+      "y": 2000,
+      "width": 450,
+      "height": 350,
+      "label": "Community 20",
+      "color": "3"
+    },
+    {
+      "id": "02cece3f281fbfd2",
+      "type": "text",
+      "x": 20,
+      "y": 2040,
+      "width": 250,
+      "height": 60,
+      "text": "**platform_icons.rs**\n`A:\\web-rust\\src\\components\\platform_icons.rs`",
+      "color": "3"
+    },
+    {
+      "id": "e748e03a119288cf",
+      "type": "text",
+      "x": 240,
+      "y": 2040,
+      "width": 250,
+      "height": 60,
+      "text": "**PlatformIcons()**\n`A:\\web-rust\\src\\components\\platform_icons.rs`",
+      "color": "3"
+    },
+    {
+      "id": "87a78181d6ef39d0",
+      "type": "group",
+      "x": 600,
+      "y": 2000,
+      "width": 450,
+      "height": 350,
+      "label": "Community 21",
+      "color": "4"
+    },
+    {
+      "id": "ce45ec8b16973c37",
+      "type": "text",
+      "x": 620,
+      "y": 2040,
+      "width": 250,
+      "height": 60,
+      "text": "**price_display.rs**\n`A:\\web-rust\\src\\components\\price_display.rs`",
+      "color": "4"
+    },
+    {
+      "id": "c1dcec772ff4442d",
+      "type": "text",
+      "x": 840,
+      "y": 2040,
+      "width": 250,
+      "height": 60,
+      "text": "**PriceDisplay()**\n`A:\\web-rust\\src\\components\\price_display.rs`",
+      "color": "4"
+    },
+    {
+      "id": "89d3942a961eac20",
+      "type": "group",
+      "x": 1200,
+      "y": 2000,
+      "width": 450,
+      "height": 350,
+      "label": "Community 22",
+      "color": "5"
+    },
+    {
+      "id": "3ac37e6a2de210ef",
+      "type": "text",
+      "x": 1220,
+      "y": 2040,
+      "width": 250,
+      "height": 60,
+      "text": "**section_header.rs**\n`A:\\web-rust\\src\\components\\section_header.rs`",
+      "color": "5"
+    },
+    {
+      "id": "47d2e9afee120566",
+      "type": "text",
+      "x": 1440,
+      "y": 2040,
+      "width": 250,
+      "height": 60,
+      "text": "**SectionHeader()**\n`A:\\web-rust\\src\\components\\section_header.rs`",
+      "color": "5"
+    },
+    {
+      "id": "09c2dc6187fbc84b",
+      "type": "group",
+      "x": 1800,
+      "y": 2000,
+      "width": 450,
+      "height": 350,
+      "label": "Community 23",
+      "color": "6"
+    },
+    {
+      "id": "08c974f6a6c4071d",
+      "type": "text",
+      "x": 1820,
+      "y": 2040,
+      "width": 250,
+      "height": 60,
+      "text": "**system_requirements.rs**\n`A:\\web-rust\\src\\components\\system_requirements.rs`",
+      "color": "6"
+    },
+    {
+      "id": "d9161663fcf4a013",
+      "type": "text",
+      "x": 2040,
+      "y": 2040,
+      "width": 250,
+      "height": 60,
+      "text": "**SystemRequirementsDisplay()**\n`A:\\web-rust\\src\\components\\system_requirements.rs`",
+      "color": "6"
+    },
+    {
+      "id": "058a746faf1e6be8",
+      "type": "group",
+      "x": 2400,
+      "y": 2000,
+      "width": 450,
+      "height": 350,
+      "label": "Community 24",
+      "color": "1"
+    },
+    {
+      "id": "2e75eb05b4717f07",
+      "type": "text",
+      "x": 2420,
+      "y": 2040,
+      "width": 250,
+      "height": 60,
+      "text": "**state.rs**\n`A:\\web-rust\\src\\server\\state.rs`",
+      "color": "1"
+    },
+    {
+      "id": "699d5ae031920bfa",
+      "type": "text",
+      "x": 2640,
+      "y": 2040,
+      "width": 250,
+      "height": 60,
+      "text": "**AppState**\n`A:\\web-rust\\src\\server\\state.rs`",
+      "color": "1"
+    },
+    {
+      "id": "7122a5eee3c34fce",
+      "type": "group",
+      "x": 0,
+      "y": 2500,
+      "width": 450,
+      "height": 350,
+      "label": "Community 25",
+      "color": "2"
+    },
+    {
+      "id": "8bc4b897ab177cbe",
+      "type": "text",
+      "x": 20,
+      "y": 2540,
+      "width": 250,
+      "height": 60,
+      "text": "**tailwind.config.js**\n`A:\\web-rust\\tailwind.config.js`",
+      "color": "2"
+    },
+    {
+      "id": "7ef3b744266e0579",
+      "type": "group",
+      "x": 600,
+      "y": 2500,
+      "width": 450,
+      "height": 350,
+      "label": "Community 26",
+      "color": "3"
+    },
+    {
+      "id": "9bfc96f0a3378a26",
+      "type": "text",
+      "x": 620,
+      "y": 2540,
+      "width": 250,
+      "height": 60,
+      "text": "**mod.rs**\n`A:\\web-rust\\src\\components\\mod.rs`",
+      "color": "3"
+    },
+    {
+      "id": "3974a94395ef127c",
+      "type": "group",
+      "x": 1200,
+      "y": 2500,
+      "width": 450,
+      "height": 350,
+      "label": "Community 27",
+      "color": "4"
+    },
+    {
+      "id": "f962a61ab3bc3931",
+      "type": "text",
+      "x": 1220,
+      "y": 2540,
+      "width": 250,
+      "height": 60,
+      "text": "**mod.rs**\n`A:\\web-rust\\src\\data\\mod.rs`",
+      "color": "4"
+    },
+    {
+      "id": "4aeab9501665fa6b",
+      "type": "group",
+      "x": 1800,
+      "y": 2500,
+      "width": 450,
+      "height": 350,
+      "label": "Community 28",
+      "color": "5"
+    },
+    {
+      "id": "3f42b6a728573430",
+      "type": "text",
+      "x": 1820,
+      "y": 2540,
+      "width": 250,
+      "height": 60,
+      "text": "**mod.rs**\n`A:\\web-rust\\src\\pages\\mod.rs`",
+      "color": "5"
+    },
+    {
+      "id": "50b8ac5981ebf27e",
+      "type": "group",
+      "x": 2400,
+      "y": 2500,
+      "width": 450,
+      "height": 350,
+      "label": "Community 29",
+      "color": "6"
+    },
+    {
+      "id": "95e3e751ca3db093",
+      "type": "text",
+      "x": 2420,
+      "y": 2540,
+      "width": 250,
+      "height": 60,
+      "text": "**mod.rs**\n`A:\\web-rust\\src\\server\\mod.rs`",
+      "color": "6"
+    },
+    {
+      "id": "60008240917c85b7",
+      "type": "group",
+      "x": 0,
+      "y": 3000,
+      "width": 450,
+      "height": 350,
+      "label": "Community 30",
+      "color": "1"
+    },
+    {
+      "id": "8364b4818af32c3b",
+      "type": "text",
+      "x": 20,
+      "y": 3040,
+      "width": 250,
+      "height": 60,
+      "text": "**Tailwind CSS 4 + Custom CSS**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "1"
+    },
+    {
+      "id": "6292940a438d4019",
+      "type": "group",
+      "x": 600,
+      "y": 3000,
+      "width": 450,
+      "height": 350,
+      "label": "Community 31",
+      "color": "2"
+    },
+    {
+      "id": "5440354383cc673a",
+      "type": "text",
+      "x": 620,
+      "y": 3040,
+      "width": 250,
+      "height": 60,
+      "text": "**Gradient Mesh Backgrounds**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "2"
+    },
+    {
+      "id": "9c0ee113234537ab",
+      "type": "group",
+      "x": 1200,
+      "y": 3000,
+      "width": 450,
+      "height": 350,
+      "label": "Community 32",
+      "color": "3"
+    },
+    {
+      "id": "10cbdcdac363864e",
+      "type": "text",
+      "x": 1220,
+      "y": 3040,
+      "width": 250,
+      "height": 60,
+      "text": "**Search / Browse Page**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "3"
+    },
+    {
+      "id": "1b8a38869614e2a0",
+      "type": "group",
+      "x": 1800,
+      "y": 3000,
+      "width": 450,
+      "height": 350,
+      "label": "Community 33",
+      "color": "4"
+    },
+    {
+      "id": "01d25687bd23f4b1",
+      "type": "text",
+      "x": 1820,
+      "y": 3040,
+      "width": 250,
+      "height": 60,
+      "text": "**Cart Drawer**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "4"
+    },
+    {
+      "id": "b84eadfefec4847f",
+      "type": "group",
+      "x": 2400,
+      "y": 3000,
+      "width": 450,
+      "height": 350,
+      "label": "Community 34",
+      "color": "5"
+    },
+    {
+      "id": "989490626936cb95",
+      "type": "text",
+      "x": 2420,
+      "y": 3040,
+      "width": 250,
+      "height": 60,
+      "text": "**Wishlist Page**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "5"
+    },
+    {
+      "id": "a41ff535e3acc289",
+      "type": "group",
+      "x": 0,
+      "y": 3500,
+      "width": 450,
+      "height": 350,
+      "label": "Community 35",
+      "color": "6"
+    },
+    {
+      "id": "b7add9d92be435ff",
+      "type": "text",
+      "x": 20,
+      "y": 3540,
+      "width": 250,
+      "height": 60,
+      "text": "**Filter Sidebar**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "6"
+    },
+    {
+      "id": "eede01d6db18b34d",
+      "type": "group",
+      "x": 600,
+      "y": 3500,
+      "width": 450,
+      "height": 350,
+      "label": "Community 36",
+      "color": "1"
+    },
+    {
+      "id": "3440e3928800a217",
+      "type": "text",
+      "x": 620,
+      "y": 3540,
+      "width": 250,
+      "height": 60,
+      "text": "**Search Overlay**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "1"
+    },
+    {
+      "id": "d82c40be8c540b4e",
+      "type": "group",
+      "x": 1200,
+      "y": 3500,
+      "width": 450,
+      "height": 350,
+      "label": "Community 37",
+      "color": "2"
+    },
+    {
+      "id": "0c9bfee30f12119f",
+      "type": "text",
+      "x": 1220,
+      "y": 3540,
+      "width": 250,
+      "height": 60,
+      "text": "**Wishlist Button**\n`docs/superpowers/specs/2026-05-02-steam-store-design.md`",
+      "color": "2"
+    },
+    {
+      "id": "e0d15e218d3aa22a",
+      "type": "group",
+      "x": 1800,
+      "y": 3500,
+      "width": 450,
+      "height": 350,
+      "label": "Community 38",
+      "color": "3"
+    },
+    {
+      "id": "25bfe99cfb396a80",
+      "type": "text",
+      "x": 1820,
+      "y": 3540,
+      "width": 250,
+      "height": 60,
+      "text": "**Task 1: Project Scaffolding**\n`docs/superpowers/plans/2026-05-02-steam-store.md`",
+      "color": "3"
+    }
+  ],
+  "edges": [
+    {
+      "id": "2c4497df2fcbf3e4",
+      "fromNode": "c7121691d667ad6c",
+      "toNode": "17d12cba991e2125",
+      "label": "contains"
+    },
+    {
+      "id": "b0f2ed1028e37204",
+      "fromNode": "c7121691d667ad6c",
+      "toNode": "9bc00925ebba1c45",
+      "label": "contains"
+    },
+    {
+      "id": "65443e5eb6ac5bf0",
+      "fromNode": "9bc00925ebba1c45",
+      "toNode": "bad7cbf75b48ba24",
+      "label": "calls"
+    },
+    {
+      "id": "fcdf8923cb739023",
+      "fromNode": "c980389bb9b5c348",
+      "toNode": "aba4404b108026a7",
+      "label": "contains"
+    },
+    {
+      "id": "ba7a2ab71db3d6e9",
+      "fromNode": "28253a4a0fc228a5",
+      "toNode": "bad7cbf75b48ba24",
+      "label": "contains"
+    },
+    {
+      "id": "f438e34ea11d65ce",
+      "fromNode": "80561d9561e88e75",
+      "toNode": "9515e3000cb114d6",
+      "label": "contains"
+    },
+    {
+      "id": "e5288fc243643b69",
+      "fromNode": "e9ee59490cf0c9fc",
+      "toNode": "66a1d11c90364026",
+      "label": "contains"
+    },
+    {
+      "id": "e6973e801946b585",
+      "fromNode": "e9ee59490cf0c9fc",
+      "toNode": "41edf17399d7cd0b",
+      "label": "contains"
+    },
+    {
+      "id": "c380adb20fce30b4",
+      "fromNode": "66a1d11c90364026",
+      "toNode": "a532027153cef207",
+      "label": "method"
+    },
+    {
+      "id": "2c1ba72051af1a85",
+      "fromNode": "18b99e9711cfa60c",
+      "toNode": "e3554d72db8d281e",
+      "label": "contains"
+    },
+    {
+      "id": "6643b50b3a793eeb",
+      "fromNode": "3ad97c1552818db0",
+      "toNode": "1f5a342898641bf9",
+      "label": "contains"
+    },
+    {
+      "id": "d91752abc2463905",
+      "fromNode": "3ad97c1552818db0",
+      "toNode": "97b3e05d48d90c7a",
+      "label": "contains"
+    },
+    {
+      "id": "0a7bb1663a1401d8",
+      "fromNode": "3ad97c1552818db0",
+      "toNode": "4240388c426ca910",
+      "label": "contains"
+    },
+    {
+      "id": "4e1e0765b161aad0",
+      "fromNode": "c45279ef3253cf81",
+      "toNode": "580767f304afd4dd",
+      "label": "contains"
+    },
+    {
+      "id": "82ce8c457b9073fd",
+      "fromNode": "8db7474cef504f42",
+      "toNode": "cfed9ef43e15049d",
+      "label": "contains"
+    },
+    {
+      "id": "c645aef6b1d1e13d",
+      "fromNode": "d67b131fdbb7ffc0",
+      "toNode": "28597db7f57bdcec",
+      "label": "contains"
+    },
+    {
+      "id": "d6e8258b50433d24",
+      "fromNode": "9b26cf9e9ec78d22",
+      "toNode": "d59a63cddcdfc823",
+      "label": "contains"
+    },
+    {
+      "id": "801ac5619637cbc0",
+      "fromNode": "28802ee870d8f598",
+      "toNode": "f578fee300d98e27",
+      "label": "contains"
+    },
+    {
+      "id": "1a223e744c9b0c53",
+      "fromNode": "02cece3f281fbfd2",
+      "toNode": "e748e03a119288cf",
+      "label": "contains"
+    },
+    {
+      "id": "022c528e50d065ae",
+      "fromNode": "ce45ec8b16973c37",
+      "toNode": "c1dcec772ff4442d",
+      "label": "contains"
+    },
+    {
+      "id": "078ca6b1cea987f2",
+      "fromNode": "a2fd0faa66c403f2",
+      "toNode": "07e599180b04e2f4",
+      "label": "contains"
+    },
+    {
+      "id": "8b1cf4aed6526740",
+      "fromNode": "a2fd0faa66c403f2",
+      "toNode": "de21e362e7e303b1",
+      "label": "contains"
+    },
+    {
+      "id": "8dcb0988f733aaa9",
+      "fromNode": "eb0fb89a2e10223c",
+      "toNode": "1a30eff59f91d55d",
+      "label": "contains"
+    },
+    {
+      "id": "dd18040f81e61998",
+      "fromNode": "3ac37e6a2de210ef",
+      "toNode": "47d2e9afee120566",
+      "label": "contains"
+    },
+    {
+      "id": "60e2dd85f93bf8ff",
+      "fromNode": "08c974f6a6c4071d",
+      "toNode": "d9161663fcf4a013",
+      "label": "contains"
+    },
+    {
+      "id": "6bfe3b1a5c9a72b6",
+      "fromNode": "d2f902a77c5b56fa",
+      "toNode": "7d544ab98c1ca2aa",
+      "label": "contains"
+    },
+    {
+      "id": "728f827f04441f88",
+      "fromNode": "8d69ecc5bfb47ef0",
+      "toNode": "a6fefc81c6d56371",
+      "label": "contains"
+    },
+    {
+      "id": "3f68c52a8f069104",
+      "fromNode": "8d69ecc5bfb47ef0",
+      "toNode": "1096db0efdd46134",
+      "label": "contains"
+    },
+    {
+      "id": "b428d0f7ec19b05b",
+      "fromNode": "8d69ecc5bfb47ef0",
+      "toNode": "00ebd31812319e0c",
+      "label": "contains"
+    },
+    {
+      "id": "bab396119e9f11a8",
+      "fromNode": "8d69ecc5bfb47ef0",
+      "toNode": "8953fb6926e78842",
+      "label": "contains"
+    },
+    {
+      "id": "edf4532233a0ba8c",
+      "fromNode": "00ebd31812319e0c",
+      "toNode": "8953fb6926e78842",
+      "label": "calls"
+    },
+    {
+      "id": "f7129a320148c004",
+      "fromNode": "1d5b532af5ee0295",
+      "toNode": "a303026ad31948b4",
+      "label": "contains"
+    },
+    {
+      "id": "5f064f491320b9a9",
+      "fromNode": "1d5b532af5ee0295",
+      "toNode": "ddba515059d3a75c",
+      "label": "contains"
+    },
+    {
+      "id": "70670cb05d60b771",
+      "fromNode": "1d5b532af5ee0295",
+      "toNode": "36b6605b13827272",
+      "label": "contains"
+    },
+    {
+      "id": "f44d23faa32f537d",
+      "fromNode": "1d5b532af5ee0295",
+      "toNode": "edf6ebeafc29b21b",
+      "label": "contains"
+    },
+    {
+      "id": "850e53cd9fb1890c",
+      "fromNode": "1d5b532af5ee0295",
+      "toNode": "52e95b0463915bc3",
+      "label": "contains"
+    },
+    {
+      "id": "0d2f9f9525dc78d1",
+      "fromNode": "1d5b532af5ee0295",
+      "toNode": "63e2532fca0fccb7",
+      "label": "contains"
+    },
+    {
+      "id": "f960ea7ce017943f",
+      "fromNode": "edf6ebeafc29b21b",
+      "toNode": "52e95b0463915bc3",
+      "label": "calls"
+    },
+    {
+      "id": "c7bbca877d8fafed",
+      "fromNode": "edf6ebeafc29b21b",
+      "toNode": "63e2532fca0fccb7",
+      "label": "calls"
+    },
+    {
+      "id": "88e29d145312f40e",
+      "fromNode": "41678557d6d6d3c9",
+      "toNode": "b51edd673a7711d2",
+      "label": "contains"
+    },
+    {
+      "id": "568fa0f099130e1f",
+      "fromNode": "41678557d6d6d3c9",
+      "toNode": "5c608313ffd35f91",
+      "label": "contains"
+    },
+    {
+      "id": "9d4a07c1628c7ed0",
+      "fromNode": "41678557d6d6d3c9",
+      "toNode": "684121c0aae5bd34",
+      "label": "contains"
+    },
+    {
+      "id": "4bdfa517341792b1",
+      "fromNode": "41678557d6d6d3c9",
+      "toNode": "ea1d5cfdcbacdd89",
+      "label": "contains"
+    },
+    {
+      "id": "967a089fe67cce62",
+      "fromNode": "41678557d6d6d3c9",
+      "toNode": "7ff85570b56d8618",
+      "label": "contains"
+    },
+    {
+      "id": "867712848e1383b8",
+      "fromNode": "41678557d6d6d3c9",
+      "toNode": "3296c754e3a91795",
+      "label": "contains"
+    },
+    {
+      "id": "d63a6ebd1f32052b",
+      "fromNode": "3296c754e3a91795",
+      "toNode": "d3fb8042c03e8eb5",
+      "label": "method"
+    },
+    {
+      "id": "5a00eaa9f973f801",
+      "fromNode": "2e75eb05b4717f07",
+      "toNode": "699d5ae031920bfa",
+      "label": "contains"
+    },
+    {
+      "id": "7301a03471dac1b4",
+      "fromNode": "6518f738a41a91eb",
+      "toNode": "a813e72bb5e393b7",
+      "label": "references"
+    },
+    {
+      "id": "844a458d8a567dc1",
+      "fromNode": "6518f738a41a91eb",
+      "toNode": "74b1595d71e75482",
+      "label": "conceptually_related_to"
+    },
+    {
+      "id": "673ac5d6fe157164",
+      "fromNode": "6518f738a41a91eb",
+      "toNode": "c32394aa2bdabcca",
+      "label": "conceptually_related_to"
+    },
+    {
+      "id": "cb112c672fbd3514",
+      "fromNode": "6518f738a41a91eb",
+      "toNode": "210faec8a9446101",
+      "label": "conceptually_related_to"
+    },
+    {
+      "id": "caca66a0dec6987b",
+      "fromNode": "74b1595d71e75482",
+      "toNode": "a813e72bb5e393b7",
+      "label": "references"
+    },
+    {
+      "id": "64b152a05ee62caf",
+      "fromNode": "74b1595d71e75482",
+      "toNode": "48590c2deeb04286",
+      "label": "conceptually_related_to"
+    },
+    {
+      "id": "a41bc64e7dd898e1",
+      "fromNode": "0052cfd7760dfb33",
+      "toNode": "08f0849f5238038d",
+      "label": "conceptually_related_to"
+    },
+    {
+      "id": "794358034d2e9484",
+      "fromNode": "0052cfd7760dfb33",
+      "toNode": "7606694d72cfd7ea",
+      "label": "references"
+    },
+    {
+      "id": "7b3ebd50912be8d9",
+      "fromNode": "c2ae182fc89dbcfd",
+      "toNode": "ed5d2d6ff06a0c94",
+      "label": "conceptually_related_to"
+    },
+    {
+      "id": "28b238da1bb2263f",
+      "fromNode": "c2ae182fc89dbcfd",
+      "toNode": "8cc64c9e00568eb7",
+      "label": "conceptually_related_to"
+    },
+    {
+      "id": "f35ed73b71d079ad",
+      "fromNode": "ed5d2d6ff06a0c94",
+      "toNode": "3429926f9a3a0ff7",
+      "label": "conceptually_related_to"
+    },
+    {
+      "id": "42615abfd35974d2",
+      "fromNode": "cf5775adf1bf6311",
+      "toNode": "71d912c0221d9e04",
+      "label": "conceptually_related_to"
+    },
+    {
+      "id": "f1f1fd2d58a55c61",
+      "fromNode": "f49e1e6742887821",
+      "toNode": "21b4c6ef59194a73",
+      "label": "conceptually_related_to"
+    },
+    {
+      "id": "d1c07044aebe8d64",
+      "fromNode": "044f3188184448ac",
+      "toNode": "2d05f8498cc3ccac",
+      "label": "conceptually_related_to"
+    },
+    {
+      "id": "587c89ee95211964",
+      "fromNode": "044f3188184448ac",
+      "toNode": "55068d3f04ee219c",
+      "label": "conceptually_related_to"
+    },
+    {
+      "id": "075e50aecfca3c6b",
+      "fromNode": "044f3188184448ac",
+      "toNode": "b137bdf3df726ef5",
+      "label": "references"
+    },
+    {
+      "id": "b6a02c89d72a4ae0",
+      "fromNode": "3429926f9a3a0ff7",
+      "toNode": "6f95e5c25c0ac26c",
+      "label": "references"
+    },
+    {
+      "id": "41365f934882502e",
+      "fromNode": "71d912c0221d9e04",
+      "toNode": "21b4c6ef59194a73",
+      "label": "semantically_similar_to"
+    }
+  ]
+}

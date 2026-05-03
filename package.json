@@ -2,6 +2,9 @@
   "name": "steam-store",
   "private": true,
   "devDependencies": {
-    "tailwindcss": "^4.0.0"
+    "tailwindcss": "^4.2.4"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.2.4"
   }
 }
